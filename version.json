@@ -1,0 +1,7 @@
+{
+ "versionCode": 157,
+ "versionName": "5.44",
+ "size": 54844404,
+ "notes": "Finds out why Navi Auto closes without an error: after it happens, a card shows what Android recorded. Drive health counts restarts.",
+ "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/CarMaps.apk"
+}
