@@ -1,7 +1,7 @@
 {
- "versionCode": 55,
- "versionName": "0.55",
- "size": 33578804,
- "notes": "Buildings close to the camera no longer get cut open when zoomed in and tilted, and map labels no longer show through the glass buttons and panels.",
+ "versionCode": 56,
+ "versionName": "0.56",
+ "size": 33579464,
+ "notes": "Switching between 2D and 3D while looking around the map now turns around your car, so it stays in the same spot on screen.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
