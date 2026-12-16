@@ -1,7 +1,7 @@
 {
- "versionCode": 37,
- "versionName": "0.37",
- "size": 33354156,
- "notes": "Move the navigation bar like a widget, and remove widgets with the red x while they wiggle.",
+ "versionCode": 38,
+ "versionName": "0.38",
+ "size": 33354160,
+ "notes": "Should fix the music going silent after spoken announcements on the head unit.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
