@@ -1,7 +1,7 @@
 {
- "versionCode": 45,
- "versionName": "0.45",
- "size": 33491320,
- "notes": "Bridges now stand up off the ground: overpasses and stacked ramps are raised by level with sloped ends, a visible edge, and a shadow on what is below. Your route, car and turn arrows ride up onto bridges, and the route goes under bridges and behind buildings (shown faintly through). New 2D/3D button above the zoom buttons. Falling snow stays smooth while parked.",
+ "versionCode": 46,
+ "versionName": "0.46",
+ "size": 33514772,
+ "notes": "Only bridges that cross over a road or railway stand up now; river bridges stay at road level, so your route no longer floats over the water. Switching between 2D and 3D animates: the map tilts while buildings and bridges rise up or sink down.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
