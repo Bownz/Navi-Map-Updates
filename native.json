@@ -1,7 +1,7 @@
 {
- "versionCode": 30,
- "versionName": "0.30",
+ "versionCode": 31,
+ "versionName": "0.31",
  "size": 32658187,
- "notes": "Keeps your arrow on the road instead of drifting beside it. No more rerouting loops from driveways. Widgets wobble and snap to a grid.",
+ "notes": "Your arrow stays on the road and turns smoothly through corners, and lets go right away when you turn somewhere the route doesn't go.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
