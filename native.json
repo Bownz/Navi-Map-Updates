@@ -1,7 +1,7 @@
 {
- "versionCode": 47,
- "versionName": "0.47",
- "size": 33518772,
- "notes": "Hills in 3D: when the map is tilted, the ground now follows the land, with buildings, your route, the car and labels sitting on it (switch in Settings). Raised bridges are off for now.",
+ "versionCode": 48,
+ "versionName": "0.48",
+ "size": 33519848,
+ "notes": "3D hills now get soft, natural light from their slopes (from the sun by day) instead of the old grey hill shading.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
