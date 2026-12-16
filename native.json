@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "0.29",
- "size": 32657787,
- "notes": "Fixes directions rerouting over and over when you start from a driveway or parking lot. Widgets wobble and snap to a grid when you move them.",
+ "versionCode": 30,
+ "versionName": "0.30",
+ "size": 32658187,
+ "notes": "Keeps your arrow on the road instead of drifting beside it. No more rerouting loops from driveways. Widgets wobble and snap to a grid.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
