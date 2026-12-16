@@ -1,7 +1,7 @@
 {
- "versionCode": 41,
- "versionName": "0.41",
- "size": 33373068,
- "notes": "Faster, smoother map with less work per frame, and cooler running while parked.",
+ "versionCode": 42,
+ "versionName": "0.42",
+ "size": 33374668,
+ "notes": "Water sits a little below the land, so bridges and shorelines stand out when tilted. The view now swoops at junctions: it tilts toward top-down and starts turning toward the new road just before a turn.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
