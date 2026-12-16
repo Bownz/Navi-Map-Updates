@@ -1,7 +1,7 @@
 {
- "versionCode": 42,
- "versionName": "0.42",
- "size": 33374668,
- "notes": "Water sits a little below the land, so bridges and shorelines stand out when tilted. The view now swoops at junctions: it tilts toward top-down and starts turning toward the new road just before a turn.",
+ "versionCode": 43,
+ "versionName": "0.43",
+ "size": 33378700,
+ "notes": "Shorelines now slope gently into the water (shallow water fading to deep), and bridges cast their shadow down onto the water below them. Also: the view swoops at junctions.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
