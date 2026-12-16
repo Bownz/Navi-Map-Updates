@@ -1,7 +1,7 @@
 {
- "versionCode": 50,
- "versionName": "0.50",
- "size": 33520616,
- "notes": "Pop-ups close with a tap outside or the back button. Swipe the music player back toward its edge to put it away; tapping the map beside it closes it too.",
+ "versionCode": 51,
+ "versionName": "0.51",
+ "size": 33521176,
+ "notes": "The music player stays open beside the map: the map slides over so your car stays in the middle of the part you can see. Swipe the player back toward its edge to put it away.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
