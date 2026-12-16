@@ -1,7 +1,7 @@
 {
- "versionCode": 54,
- "versionName": "0.54",
- "size": 33578800,
- "notes": "Routes now use the speed limits you have surveyed, and the app learns how you actually drive on each kind of road, so routes and arrival times fit you better (the arrival time also adjusts during a trip). The 2D/3D switch animates even when you are not following the car, and road names stay put while you move the map.",
+ "versionCode": 55,
+ "versionName": "0.55",
+ "size": 33578804,
+ "notes": "Buildings close to the camera no longer get cut open when zoomed in and tilted, and map labels no longer show through the glass buttons and panels.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
