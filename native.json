@@ -1,7 +1,7 @@
 {
- "versionCode": 49,
- "versionName": "0.49",
- "size": 33520612,
- "notes": "Roads stay straight on the 3D hills now (no more kinks). Switching between 2D and 3D keeps your car in the same spot on screen.",
+ "versionCode": 50,
+ "versionName": "0.50",
+ "size": 33520616,
+ "notes": "Pop-ups close with a tap outside or the back button. Swipe the music player back toward its edge to put it away; tapping the map beside it closes it too.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
