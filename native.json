@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "0.32",
- "size": 32675403,
- "notes": "New \"Navi Native voice\" app for the steering-wheel button, with a listening bubble you can close to cancel.",
+ "versionCode": 33,
+ "versionName": "0.33",
+ "size": 33354160,
+ "notes": "Steering-wheel play/pause works on any screen, and a \"Navi Native music\" button helper for Dudu's key settings.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
