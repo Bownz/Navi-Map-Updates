@@ -1,7 +1,7 @@
 {
- "versionCode": 35,
- "versionName": "0.35",
+ "versionCode": 36,
+ "versionName": "0.36",
  "size": 33354156,
- "notes": "Miles until empty shows on the map. More music fixes, and music status in the health report.",
+ "notes": "Fixes the music cutting out for a second every so often.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
