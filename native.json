@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "0.26",
+ "versionCode": 28,
+ "versionName": "0.28",
  "size": 32657787,
- "notes": "Fixes Navi Native closing by itself a few seconds after opening.",
+ "notes": "Navigation buttons at the bottom left, Settings in the Apps drawer, and the music player slides in as a glass card.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
