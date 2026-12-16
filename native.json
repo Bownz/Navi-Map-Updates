@@ -1,7 +1,7 @@
 {
- "versionCode": 25,
- "versionName": "0.25",
+ "versionCode": 26,
+ "versionName": "0.26",
  "size": 32657787,
- "notes": "Voice commands, phone favorites, weather and icy-road warnings, navigation that keeps going in the background, music, apps drawer and movable widgets.",
+ "notes": "Fixes Navi Native closing by itself a few seconds after opening.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
