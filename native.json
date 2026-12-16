@@ -1,7 +1,7 @@
 {
- "versionCode": 51,
- "versionName": "0.51",
- "size": 33521176,
- "notes": "The music player stays open beside the map: the map slides over so your car stays in the middle of the part you can see. Swipe the player back toward its edge to put it away.",
+ "versionCode": 52,
+ "versionName": "0.52",
+ "size": 33521172,
+ "notes": "Search and Saved now close with a tap outside them, like the other panels.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
