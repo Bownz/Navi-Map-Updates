@@ -1,7 +1,7 @@
 {
- "versionCode": 43,
- "versionName": "0.43",
- "size": 33378700,
- "notes": "Shorelines now slope gently into the water (shallow water fading to deep), and bridges cast their shadow down onto the water below them. Also: the view swoops at junctions.",
+ "versionCode": 44,
+ "versionName": "0.44",
+ "size": 33456964,
+ "notes": "A raised 3D arrow shows each turn, with arrows painted on the lanes. You are now a silver sedan on the map (Settings can switch back to the arrow). Buildings cast real shadows from the sun, and a new Auto theme goes light by day, dark at night. Snow or rain falls on the map when it is coming down, roads turn pale when they may be icy, and an optional rain radar shows when you zoom out.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
