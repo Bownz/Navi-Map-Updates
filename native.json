@@ -1,7 +1,7 @@
 {
- "versionCode": 39,
- "versionName": "0.39",
+ "versionCode": 40,
+ "versionName": "0.40",
  "size": 33354156,
- "notes": "Survey is in the Apps drawer next to Settings. Tap outside the drawer or press Back to close it.",
+ "notes": "Survey is in the Apps drawer next to Settings; tap outside or press Back to close it. Clearer health report.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
