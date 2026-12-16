@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "0.28",
+ "versionCode": 29,
+ "versionName": "0.29",
  "size": 32657787,
- "notes": "Navigation buttons at the bottom left, Settings in the Apps drawer, and the music player slides in as a glass card.",
+ "notes": "Fixes directions rerouting over and over when you start from a driveway or parking lot. Widgets wobble and snap to a grid when you move them.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
