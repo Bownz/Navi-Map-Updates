@@ -1,7 +1,7 @@
 {
- "versionCode": 31,
- "versionName": "0.31",
- "size": 32658187,
- "notes": "Your arrow stays on the road and turns smoothly through corners, and lets go right away when you turn somewhere the route doesn't go.",
+ "versionCode": 32,
+ "versionName": "0.32",
+ "size": 32675403,
+ "notes": "New \"Navi Native voice\" app for the steering-wheel button, with a listening bubble you can close to cancel.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
