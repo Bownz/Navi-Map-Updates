@@ -1,7 +1,7 @@
 {
- "versionCode": 52,
- "versionName": "0.52",
- "size": 33521172,
- "notes": "Search and Saved now close with a tap outside them, like the other panels.",
+ "versionCode": 53,
+ "versionName": "0.53",
+ "size": 33557672,
+ "notes": "At night your car lights the road ahead with headlights. Your destination, saved places and gas stations now stand up on the map as little 3D markers. Zoomed out you are the arrow again. Route shields are smaller.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
