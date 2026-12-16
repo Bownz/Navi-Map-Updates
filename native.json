@@ -1,7 +1,7 @@
 {
- "versionCode": 56,
- "versionName": "0.56",
- "size": 33579464,
- "notes": "Switching between 2D and 3D while looking around the map now turns around your car, so it stays in the same spot on screen.",
+ "versionCode": 57,
+ "versionName": "0.57",
+ "size": 33579460,
+ "notes": "Search, Saved and Apps open right beside the navigation buttons, and widgets slide out of the way of them and of the music player. Search has a mic (no keyboard until you tap the box). Settings is now a few big categories with their own pages, and app icons are bigger.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
