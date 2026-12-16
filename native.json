@@ -1,7 +1,7 @@
 {
- "versionCode": 53,
- "versionName": "0.53",
- "size": 33557672,
- "notes": "At night your car lights the road ahead with headlights. Your destination, saved places and gas stations now stand up on the map as little 3D markers. Zoomed out you are the arrow again. Route shields are smaller.",
+ "versionCode": 54,
+ "versionName": "0.54",
+ "size": 33578800,
+ "notes": "Routes now use the speed limits you have surveyed, and the app learns how you actually drive on each kind of road, so routes and arrival times fit you better (the arrival time also adjusts during a trip). The 2D/3D switch animates even when you are not following the car, and road names stay put while you move the map.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
