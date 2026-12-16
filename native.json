@@ -1,7 +1,7 @@
 {
- "versionCode": 38,
- "versionName": "0.38",
- "size": 33354160,
- "notes": "Should fix the music going silent after spoken announcements on the head unit.",
+ "versionCode": 39,
+ "versionName": "0.39",
+ "size": 33354156,
+ "notes": "Survey is in the Apps drawer next to Settings. Tap outside the drawer or press Back to close it.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
