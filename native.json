@@ -1,7 +1,7 @@
 {
- "versionCode": 46,
- "versionName": "0.46",
- "size": 33514772,
- "notes": "Only bridges that cross over a road or railway stand up now; river bridges stay at road level, so your route no longer floats over the water. Switching between 2D and 3D animates: the map tilts while buildings and bridges rise up or sink down.",
+ "versionCode": 47,
+ "versionName": "0.47",
+ "size": 33518772,
+ "notes": "Hills in 3D: when the map is tilted, the ground now follows the land, with buildings, your route, the car and labels sitting on it (switch in Settings). Raised bridges are off for now.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
