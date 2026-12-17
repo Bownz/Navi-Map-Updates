@@ -1,7 +1,7 @@
 {
- "versionCode": 62,
- "versionName": "0.62",
- "size": 33599844,
- "notes": "If music keeps playing but goes silent, Navi now notices within a few seconds and restarts the sound. The Health report also shows what Android has playing.",
+ "versionCode": 63,
+ "versionName": "0.63",
+ "size": 33599840,
+ "notes": "Music that keeps playing silently now gets its sound rebuilt automatically within a few seconds. There is also a \"Music silent? Restart the sound\" button in the Health report.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
