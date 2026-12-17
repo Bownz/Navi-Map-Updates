@@ -1,7 +1,7 @@
 {
- "versionCode": 77,
- "versionName": "0.77",
- "size": 33679412,
- "notes": "Day and night switch smoothly without rebuilding the map (your route, turn arrow and music stay put). 3D hills are lighter on the graphics chip.",
+ "versionCode": 78,
+ "versionName": "0.78",
+ "size": 33818020,
+ "notes": "A living sky: the map takes on the real light of the day (golden hour, sunset glow, twilight, overcast), with the sun, moon and stars when you tilt back. Midna now wears the same look as Navi, day and night.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
