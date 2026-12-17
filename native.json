@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "0.92",
+  "versionCode": 93,
+  "versionName": "0.93",
   "size": 23158643,
-  "notes": "Faster 3D hills: less work for the graphics chip each frame (same look).",
+  "notes": "The music check is more patient: it no longer rebuilds the sound over a brief false reading (especially just after Navi starts). Code tidy-up.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
