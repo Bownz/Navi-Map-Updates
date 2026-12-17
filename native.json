@@ -1,7 +1,7 @@
 {
- "versionCode": 82,
- "versionName": "0.82",
- "size": 23132307,
- "notes": "Theme and interface style changes fade smoothly. The zoom buttons grow upward when the re-center button appears, instead of off the bottom of the screen.",
+ "versionCode": 83,
+ "versionName": "0.83",
+ "size": 23132303,
+ "notes": "Frost style: the speedometer keeps its ticks, track and glow, and buttons, lanes and the music pane read properly on light glass.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
