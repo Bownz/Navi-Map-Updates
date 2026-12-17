@@ -1,7 +1,7 @@
 {
- "versionCode": 76,
- "versionName": "0.76",
- "size": 33675792,
- "notes": "Reliability fixes: asking for a new place while rerouting no longer gets ignored, ending navigation can no longer restart it, and a rare crash when saving a speed sign mid-reroute is fixed.",
+ "versionCode": 77,
+ "versionName": "0.77",
+ "size": 33679412,
+ "notes": "Day and night switch smoothly without rebuilding the map (your route, turn arrow and music stay put). 3D hills are lighter on the graphics chip.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
