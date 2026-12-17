@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.85",
-  "size": 23132359,
-  "notes": "Smoother: panels rise in and fade out, pages slide, toasts fade, all on one motion curve. Music card hides while the Midna pane is open. Midna fits snugly with Navi-sized corners. Stronger shadows in Frost.",
+  "versionCode": 86,
+  "versionName": "0.86",
+  "size": 23140515,
+  "notes": "Map: the car follows the road between GPS fixes, the camera eases into bends and zooms in a little for curves ahead. While navigating the route stands out (soft flowing arrows, the road you turn onto glows, the rest steps back). Fields and water have more depth, buildings catch warm low sun, road names bend smoothly, fewer small names at speed. The light map is less washed out.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
