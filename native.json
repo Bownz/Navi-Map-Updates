@@ -1,7 +1,7 @@
 {
- "versionCode": 65,
- "versionName": "0.65",
- "size": 33599840,
- "notes": "Fixes music going silent: the head unit was muting the music channel. Navi now switches it back on while music is playing and records when it happens.",
+ "versionCode": 66,
+ "versionName": "0.66",
+ "size": 33599844,
+ "notes": "Fixes music staying silent after a voice command: the speech recognizer muted the music and left it muted. Navi now closes it properly after each use and switches the music back on.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
