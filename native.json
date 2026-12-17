@@ -1,7 +1,7 @@
 {
- "versionCode": 81,
- "versionName": "0.81",
- "size": 23132303,
- "notes": "Choose one interface style for the day and another for the night (Settings > Map & display > Interface style). Changing style no longer reloads the map.",
+ "versionCode": 82,
+ "versionName": "0.82",
+ "size": 23132307,
+ "notes": "Theme and interface style changes fade smoothly. The zoom buttons grow upward when the re-center button appears, instead of off the bottom of the screen.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
