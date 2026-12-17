@@ -1,7 +1,7 @@
 {
- "versionCode": 79,
- "versionName": "0.79",
- "size": 23054493,
- "notes": "Leaner: the app is a third smaller (faster updates), carries 80% less code, and starts up using much less memory.",
+ "versionCode": 80,
+ "versionName": "0.80",
+ "size": 23132303,
+ "notes": "Pick an interface style (Navi Glass, Graphite, Midnight, Aurora, Ember or Frost) - Midna follows it. Map themes now show little pictures to tap. The Radar map theme is gone.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
