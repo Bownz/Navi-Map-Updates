@@ -1,7 +1,7 @@
 {
- "versionCode": 60,
- "versionName": "0.60",
- "size": 33579608,
- "notes": "Fewer wrong businesses (stale listings hidden), street and business names no longer flicker on the 3D hills, the map is one level closer, and your car is bigger with its headlights at the front.",
+ "versionCode": 61,
+ "versionName": "0.61",
+ "size": 33583460,
+ "notes": "Choose which kinds of businesses show on the map (Settings > Map & display > Businesses). If the music cuts out, the Health report has a QR code with the details to scan and send. Your car is a bit bigger.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
