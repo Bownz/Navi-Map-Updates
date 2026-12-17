@@ -1,7 +1,7 @@
 {
- "versionCode": 68,
- "versionName": "0.68",
- "size": 33599888,
- "notes": "Music going silent: Android was refusing to switch the music mute back off. Navi now has permission to, and tries several ways.",
+ "versionCode": 69,
+ "versionName": "0.69",
+ "size": 33649272,
+ "notes": "Home, work and your other place buttons show the drive time from where you are, updated every 30 seconds. Street names and icons stay put instead of jumping around while you drive.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
