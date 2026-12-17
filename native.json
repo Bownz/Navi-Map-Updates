@@ -1,7 +1,7 @@
 {
- "versionCode": 73,
- "versionName": "0.73",
- "size": 33657564,
- "notes": "The car view is tilted to 68 degrees by default (a little more top-down than before).",
+ "versionCode": 74,
+ "versionName": "0.74",
+ "size": 33673948,
+ "notes": "Set the car view tilt yourself: Settings > Map & display > Car view tilt. Tilting the map with two fingers shows the angle.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
