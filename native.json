@@ -1,7 +1,7 @@
 {
- "versionCode": 64,
- "versionName": "0.64",
+ "versionCode": 65,
+ "versionName": "0.65",
  "size": 33599840,
- "notes": "An audio recorder for the music going silent: Navi saves a recording of everything happening with the sound when it stops, and Health > \"Music problem? Send a recording to Claude\" shows it as QR codes.",
+ "notes": "Fixes music going silent: the head unit was muting the music channel. Navi now switches it back on while music is playing and records when it happens.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
