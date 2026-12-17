@@ -1,7 +1,7 @@
 {
- "versionCode": 59,
- "versionName": "0.59",
- "size": 33579460,
- "notes": "Fix for music going silent after a spoken direction or speed limit: the music now just dips under the voice and comes back.",
+ "versionCode": 60,
+ "versionName": "0.60",
+ "size": 33579608,
+ "notes": "Fewer wrong businesses (stale listings hidden), street and business names no longer flicker on the 3D hills, the map is one level closer, and your car is bigger with its headlights at the front.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
