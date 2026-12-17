@@ -1,7 +1,7 @@
 {
- "versionCode": 61,
- "versionName": "0.61",
- "size": 33583460,
- "notes": "Choose which kinds of businesses show on the map (Settings > Map & display > Businesses). If the music cuts out, the Health report has a QR code with the details to scan and send. Your car is a bit bigger.",
+ "versionCode": 62,
+ "versionName": "0.62",
+ "size": 33599844,
+ "notes": "If music keeps playing but goes silent, Navi now notices within a few seconds and restarts the sound. The Health report also shows what Android has playing.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
