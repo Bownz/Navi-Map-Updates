@@ -1,7 +1,7 @@
 {
- "versionCode": 84,
- "versionName": "0.84",
- "size": 23132303,
- "notes": "Frost style: Midna's Now Playing screen stays light and clean instead of turning a murky grey.",
- "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
+  "versionCode": 85,
+  "versionName": "0.85",
+  "size": 23132359,
+  "notes": "Smoother: panels rise in and fade out, pages slide, toasts fade, all on one motion curve. Music card hides while the Midna pane is open. Midna fits snugly with Navi-sized corners. Stronger shadows in Frost.",
+  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
