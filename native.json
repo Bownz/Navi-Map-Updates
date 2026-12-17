@@ -1,7 +1,7 @@
 {
- "versionCode": 83,
- "versionName": "0.83",
+ "versionCode": 84,
+ "versionName": "0.84",
  "size": 23132303,
- "notes": "Frost style: the speedometer keeps its ticks, track and glow, and buttons, lanes and the music pane read properly on light glass.",
+ "notes": "Frost style: Midna's Now Playing screen stays light and clean instead of turning a murky grey.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
