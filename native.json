@@ -1,7 +1,7 @@
 {
- "versionCode": 75,
- "versionName": "0.75",
- "size": 33673948,
- "notes": "The car view is tilted to 73 degrees by default (still adjustable in Settings > Map & display).",
+ "versionCode": 76,
+ "versionName": "0.76",
+ "size": 33675792,
+ "notes": "Reliability fixes: asking for a new place while rerouting no longer gets ignored, ending navigation can no longer restart it, and a rare crash when saving a speed sign mid-reroute is fixed.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
