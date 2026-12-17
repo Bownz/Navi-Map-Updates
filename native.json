@@ -1,7 +1,7 @@
 {
- "versionCode": 69,
- "versionName": "0.69",
- "size": 33649272,
- "notes": "Home, work and your other place buttons show the drive time from where you are, updated every 30 seconds. Street names and icons stay put instead of jumping around while you drive.",
+ "versionCode": 70,
+ "versionName": "0.70",
+ "size": 33633016,
+ "notes": "Fixes the route line sometimes missing while navigating: Navi now checks every second that the map is showing your route and puts it back if not.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
