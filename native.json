@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "0.87",
-  "size": 23140515,
-  "notes": "The route line now starts exactly under your car, moving with it every frame instead of catching up at each GPS fix.",
+  "versionCode": 88,
+  "versionName": "0.88",
+  "size": 23140523,
+  "notes": "The light map has more colour: fresher greens, warmer fields, richer water, and a less white haze.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
