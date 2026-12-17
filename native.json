@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "0.88",
-  "size": 23140523,
-  "notes": "The light map has more colour: fresher greens, warmer fields, richer water, and a less white haze.",
+  "versionCode": 89,
+  "versionName": "0.89",
+  "size": 23140519,
+  "notes": "The turn card sits at the top left, and a small button in its corner makes it compact (remembered).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
