@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "0.86",
+  "versionCode": 87,
+  "versionName": "0.87",
   "size": 23140515,
-  "notes": "Map: the car follows the road between GPS fixes, the camera eases into bends and zooms in a little for curves ahead. While navigating the route stands out (soft flowing arrows, the road you turn onto glows, the rest steps back). Fields and water have more depth, buildings catch warm low sun, road names bend smoothly, fewer small names at speed. The light map is less washed out.",
+  "notes": "The route line now starts exactly under your car, moving with it every frame instead of catching up at each GPS fix.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
