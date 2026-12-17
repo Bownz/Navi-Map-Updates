@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.89",
-  "size": 23140519,
-  "notes": "The turn card sits at the top left, and a small button in its corner makes it compact (remembered).",
+  "versionCode": 90,
+  "versionName": "0.90",
+  "size": 23140287,
+  "notes": "Hills hold still: the 3D ground is now fixed to the land instead of the screen, so hills no longer shift and reshape while you drive.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
