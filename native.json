@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "0.90",
-  "size": 23140287,
-  "notes": "Hills hold still: the 3D ground is now fixed to the land instead of the screen, so hills no longer shift and reshape while you drive.",
+  "versionCode": 91,
+  "versionName": "0.91",
+  "size": 23157631,
+  "notes": "The map draws about half as far ahead (the haze covers the rest), and pins beyond it no longer float on the horizon: they fade in as you get closer.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
