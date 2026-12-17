@@ -1,7 +1,7 @@
 {
- "versionCode": 71,
- "versionName": "0.71",
- "size": 33633016,
- "notes": "Fixes the dark square in the top-right of the map at night, and the route line sometimes missing while navigating.",
+ "versionCode": 72,
+ "versionName": "0.72",
+ "size": 33673948,
+ "notes": "The car view keeps the tilt and zoom you set (Settings > Map to reset). Business names and house numbers fade instead of flashing on and off. Headlights only show with the car.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
