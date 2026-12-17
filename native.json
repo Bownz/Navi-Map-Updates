@@ -1,7 +1,7 @@
 {
- "versionCode": 58,
- "versionName": "0.58",
- "size": 33579464,
- "notes": "Settings and widgets that are on or off now have real switches, easy to read at a glance.",
+ "versionCode": 59,
+ "versionName": "0.59",
+ "size": 33579460,
+ "notes": "Fix for music going silent after a spoken direction or speed limit: the music now just dips under the voice and comes back.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
