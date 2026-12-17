@@ -1,7 +1,7 @@
 {
- "versionCode": 66,
- "versionName": "0.66",
- "size": 33599844,
- "notes": "Fixes music staying silent after a voice command: the speech recognizer muted the music and left it muted. Navi now closes it properly after each use and switches the music back on.",
+ "versionCode": 67,
+ "versionName": "0.67",
+ "size": 33599840,
+ "notes": "Recordings sent to Claude now include any crash details too, and making a recording no longer pauses the map.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
