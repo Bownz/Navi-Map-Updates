@@ -1,7 +1,7 @@
 {
- "versionCode": 63,
- "versionName": "0.63",
+ "versionCode": 64,
+ "versionName": "0.64",
  "size": 33599840,
- "notes": "Music that keeps playing silently now gets its sound rebuilt automatically within a few seconds. There is also a \"Music silent? Restart the sound\" button in the Health report.",
+ "notes": "An audio recorder for the music going silent: Navi saves a recording of everything happening with the sound when it stops, and Health > \"Music problem? Send a recording to Claude\" shows it as QR codes.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
