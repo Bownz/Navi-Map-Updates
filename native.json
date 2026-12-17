@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "0.91",
-  "size": 23157631,
-  "notes": "The map draws about half as far ahead (the haze covers the rest), and pins beyond it no longer float on the horizon: they fade in as you get closer.",
+  "versionCode": 92,
+  "versionName": "0.92",
+  "size": 23158643,
+  "notes": "Faster 3D hills: less work for the graphics chip each frame (same look).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
