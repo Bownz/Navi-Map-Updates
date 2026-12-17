@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "0.94",
-  "size": 23158395,
-  "notes": "A little less drawing each frame (the light, haze and route focus layers combined), same look. The music check is more patient.",
+  "versionCode": 95,
+  "versionName": "0.95",
+  "size": 23158571,
+  "notes": "One internet check for the map and the music: it really tests the connection (works on a hotspot with no signal) every 15 seconds and whenever something fails to load. When the internet comes back, missing map pieces load right away.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
