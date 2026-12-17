@@ -1,7 +1,7 @@
 {
- "versionCode": 67,
- "versionName": "0.67",
- "size": 33599840,
- "notes": "Recordings sent to Claude now include any crash details too, and making a recording no longer pauses the map.",
+ "versionCode": 68,
+ "versionName": "0.68",
+ "size": 33599888,
+ "notes": "Music going silent: Android was refusing to switch the music mute back off. Navi now has permission to, and tries several ways.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
