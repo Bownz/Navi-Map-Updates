@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.95",
-  "size": 23158571,
-  "notes": "One internet check for the map and the music: it really tests the connection (works on a hotspot with no signal) every 15 seconds and whenever something fails to load. When the internet comes back, missing map pieces load right away.",
+  "versionCode": 96,
+  "versionName": "0.96",
+  "size": 23160403,
+  "notes": "Crash-proofing: damaged map pieces, fonts, settings files or road packs are now refused safely instead of risking a crash (found by stress-testing thousands of corrupted files).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
