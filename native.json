@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "1.07",
-  "size": 23456453,
-  "notes": "Light theme is back with grey roads, new mixed tree shapes, trees only up close, and Google-style crosswalks.",
+  "versionCode": 108,
+  "versionName": "1.08",
+  "size": 23452981,
+  "notes": "Only real roadside trees now: no more made-up trees filling woods and fields.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
