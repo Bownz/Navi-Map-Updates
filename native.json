@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "1.11",
-  "size": 23452981,
-  "notes": "The car stays clear of the trip card, the road name sits right behind the car, and the off-road view is zoomed out and angled like Google.",
+  "versionCode": 112,
+  "versionName": "1.12",
+  "size": 23453089,
+  "notes": "The car looks smaller when the map zooms out, like it is farther away.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
