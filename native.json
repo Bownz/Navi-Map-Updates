@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "1.14",
+  "versionCode": 115,
+  "versionName": "1.15",
   "size": 23455045,
-  "notes": "See roads through houses and trees in front of them; survey lines now follow the hills.",
+  "notes": "A Search box at the top; on a phone held upright, a bottom bar and full-screen panels like Google Maps.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
