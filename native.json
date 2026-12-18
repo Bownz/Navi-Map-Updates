@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "1.22",
-  "size": 23514009,
-  "notes": "Only the part of a building or tree in front of a road turns see-through, more so close up.",
+  "versionCode": 123,
+  "versionName": "1.23",
+  "size": 23514041,
+  "notes": "See-through buildings line up with roads on hills; trees fade as a whole.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
