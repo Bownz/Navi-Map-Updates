@@ -1,7 +1,7 @@
 {
-  "versionCode": 104,
-  "versionName": "1.04",
-  "size": 23415713,
-  "notes": "Settings no longer crashes with the Night blue or Maps night themes. Trees only along roads, like Google, and your route shows through buildings.",
+  "versionCode": 105,
+  "versionName": "1.05",
+  "size": 23417201,
+  "notes": "No more trees standing in the road.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
