@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.97",
-  "size": 23160803,
-  "notes": "Safety nets: if Navi ever crashes right after starting twice in a row, it opens in a simple safe mode so you still have a map. Crash notes now say what the app was doing, and you get a notice on the next start.",
+  "versionCode": 98,
+  "versionName": "0.98",
+  "size": 23238533,
+  "notes": "New Night blue map theme (soft blue roads, teal parks, deep water). 3D trees in woods and parks, every building its own shade with lighter roofs, a white dot where your route ends, and a Quiet labels option (Settings > Map & display).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
