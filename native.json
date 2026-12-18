@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "0.98",
-  "size": 23238533,
-  "notes": "New Night blue map theme (soft blue roads, teal parks, deep water). 3D trees in woods and parks, every building its own shade with lighter roofs, a white dot where your route ends, and a Quiet labels option (Settings > Map & display).",
+  "versionCode": 99,
+  "versionName": "0.99",
+  "size": 23283437,
+  "notes": "New Maps night theme: the colours of Google Maps' night navigation (teal-blue ground, light roads, deep water, cyan route). Pick it in Settings > Map & display > Map theme.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
