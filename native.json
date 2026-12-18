@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "1.06",
-  "size": 23453125,
-  "notes": "Dark now uses the Maps night look, and Light is redone in Google-style day colours.",
+  "versionCode": 107,
+  "versionName": "1.07",
+  "size": 23456453,
+  "notes": "Light theme is back with grey roads, new mixed tree shapes, trees only up close, and Google-style crosswalks.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
