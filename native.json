@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "1.12",
+  "versionCode": 113,
+  "versionName": "1.13",
   "size": 23453089,
-  "notes": "The car looks smaller when the map zooms out, like it is farther away.",
+  "notes": "On a route: a steeper view, the road name and trip card centred under the car with room to breathe.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
