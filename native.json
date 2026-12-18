@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.08",
+  "versionCode": 109,
+  "versionName": "1.09",
   "size": 23452981,
-  "notes": "Only real roadside trees now: no more made-up trees filling woods and fields.",
+  "notes": "Bigger car, lower on the screen with the road name just behind it, and a top-down view when you are off the road.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
