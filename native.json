@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.20",
-  "size": 23507733,
-  "notes": "Buildings and trees only turn see-through when, from where the camera is, they hide a road.",
+  "versionCode": 121,
+  "versionName": "1.21",
+  "size": 23509009,
+  "notes": "See-through buildings and trees now fade as one solid shape.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
