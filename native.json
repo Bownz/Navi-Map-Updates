@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.16",
-  "size": 23455045,
-  "notes": "The side tray and zoom buttons stay put in their corners.",
+  "versionCode": 117,
+  "versionName": "1.17",
+  "size": 23455169,
+  "notes": "Only the stop signs and lights ahead of you, and no more phantom streets drawn over buildings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
