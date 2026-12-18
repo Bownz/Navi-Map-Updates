@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "1.09",
-  "size": 23452981,
-  "notes": "Bigger car, lower on the screen with the road name just behind it, and a top-down view when you are off the road.",
+  "versionCode": 110,
+  "versionName": "1.10",
+  "size": 23452977,
+  "notes": "Off the road, the map holds still and your car turns on screen, like Google.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
