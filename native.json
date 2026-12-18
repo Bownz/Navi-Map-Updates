@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "1.15",
+  "versionCode": 116,
+  "versionName": "1.16",
   "size": 23455045,
-  "notes": "A Search box at the top; on a phone held upright, a bottom bar and full-screen panels like Google Maps.",
+  "notes": "The side tray and zoom buttons stay put in their corners.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
