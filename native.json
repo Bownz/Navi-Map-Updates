@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "1.13",
-  "size": 23453089,
-  "notes": "On a route: a steeper view, the road name and trip card centred under the car with room to breathe.",
+  "versionCode": 114,
+  "versionName": "1.14",
+  "size": 23455045,
+  "notes": "See roads through houses and trees in front of them; survey lines now follow the hills.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
