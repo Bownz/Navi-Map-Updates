@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "1.27",
-  "size": 23538853,
-  "notes": "Fewer taps: search results and saved places go straight to Navigate to? and the fastest route starts in 5 seconds.",
+  "versionCode": 128,
+  "versionName": "1.28",
+  "size": 23555237,
+  "notes": "Passengers' songs: Open / Ask / Off on the music card, they take turns, and a yes/no card for requests. Name each phone in the car room settings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
