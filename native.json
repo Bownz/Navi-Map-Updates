@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "1.24",
-  "size": 23538689,
-  "notes": "Buildings and trees only fade for the road ahead of you and the turns coming up.",
+  "versionCode": 125,
+  "versionName": "1.25",
+  "size": 23538849,
+  "notes": "Smaller car when parked off the road; the nav bar and zoom buttons move aside when the music player opens.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
