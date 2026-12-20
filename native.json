@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "1.35",
-  "size": 23584889,
-  "notes": "Buildings keep their colour as you pan. The car faces the right way when stopped (compass). Your blinkers flash on the car.",
+  "versionCode": 136,
+  "versionName": "1.36",
+  "size": 23585357,
+  "notes": "Smoother map (less drawing work). With the car room on, Midna has a Room tab: who's in, requests, settings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
