@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "1.38",
+  "versionCode": 139,
+  "versionName": "1.39",
   "size": 23601741,
-  "notes": "Better search: nearest first, one-tap Gas/Food/Coffee, forgiving names, recents. Voice plays your own songs first.",
+  "notes": "Search puts the places you go first, and searches along your route while navigating. Passengers' songs stay out of your history and recommendations.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
