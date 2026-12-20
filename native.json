@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "1.25",
-  "size": 23538849,
-  "notes": "Smaller car when parked off the road; the nav bar and zoom buttons move aside when the music player opens.",
+  "versionCode": 126,
+  "versionName": "1.26",
+  "size": 23538853,
+  "notes": "Steadier location (holds still when parked, smoother driving, keeps going in tunnels). Teach Navi your blinkers in Car data for turn hints.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
