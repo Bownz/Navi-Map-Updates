@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "1.37",
-  "size": 23585357,
-  "notes": "Weather now checks the nearest weather station and radar for snow and rain. Add your ZIP in Weather. Widgets can't overlap and line up with each other.",
+  "versionCode": 138,
+  "versionName": "1.38",
+  "size": 23601741,
+  "notes": "Better search: nearest first, one-tap Gas/Food/Coffee, forgiving names, recents. Voice plays your own songs first.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
