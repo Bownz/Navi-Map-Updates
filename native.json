@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "1.32",
-  "size": 23572493,
-  "notes": "Fixed flickering streaks on building roofs.",
+  "versionCode": 133,
+  "versionName": "1.33",
+  "size": 23580397,
+  "notes": "Building roofs keep one colour (no more shifting when zoomed out a little).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
