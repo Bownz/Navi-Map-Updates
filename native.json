@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "1.28",
+  "versionCode": 129,
+  "versionName": "1.29",
   "size": 23555237,
-  "notes": "Passengers' songs: Open / Ask / Off on the music card, they take turns, and a yes/no card for requests. Name each phone in the car room settings.",
+  "notes": "Survey mode no longer shows the road colour legend.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
