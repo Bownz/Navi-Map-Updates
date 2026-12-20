@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "1.29",
-  "size": 23555237,
-  "notes": "Survey mode no longer shows the road colour legend.",
+  "versionCode": 130,
+  "versionName": "1.30",
+  "size": 23571677,
+  "notes": "No more flickering on see-through buildings. Always-allowed phones in the car room never need your OK.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
