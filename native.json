@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "1.33",
-  "size": 23580397,
-  "notes": "Building roofs keep one colour (no more shifting when zoomed out a little).",
+  "versionCode": 134,
+  "versionName": "1.34",
+  "size": 23580781,
+  "notes": "Building roofs no longer flicker or change colour.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
