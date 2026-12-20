@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "1.36",
+  "versionCode": 137,
+  "versionName": "1.37",
   "size": 23585357,
-  "notes": "Smoother map (less drawing work). With the car room on, Midna has a Room tab: who's in, requests, settings.",
+  "notes": "Weather now checks the nearest weather station and radar for snow and rain. Add your ZIP in Weather. Widgets can't overlap and line up with each other.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
