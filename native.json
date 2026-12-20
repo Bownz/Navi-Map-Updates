@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "1.30",
-  "size": 23571677,
-  "notes": "No more flickering on see-through buildings. Always-allowed phones in the car room never need your OK.",
+  "versionCode": 131,
+  "versionName": "1.31",
+  "size": 23572061,
+  "notes": "Buildings no longer flash when parked: see-through only while driving.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
