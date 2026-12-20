@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "1.31",
-  "size": 23572061,
-  "notes": "Buildings no longer flash when parked: see-through only while driving.",
+  "versionCode": 132,
+  "versionName": "1.32",
+  "size": 23572493,
+  "notes": "Fixed flickering streaks on building roofs.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
