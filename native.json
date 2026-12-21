@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "1.39",
-  "size": 23601741,
-  "notes": "Search puts the places you go first, and searches along your route while navigating. Passengers' songs stay out of your history and recommendations.",
-  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
+ "versionCode": 140,
+ "versionName": "1.40",
+ "size": 23605389,
+ "notes": "Brake lights on the car on the map (the brake is learned by itself while you drive). Teach Navi your headlights, high beams, reverse, doors and more in Car data, and see every number from the car live. Blinker learning fixed.",
+ "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
