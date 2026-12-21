@@ -1,7 +1,7 @@
 {
- "versionCode": 140,
- "versionName": "1.40",
+ "versionCode": 141,
+ "versionName": "1.41",
  "size": 23605389,
- "notes": "Brake lights on the car on the map (the brake is learned by itself while you drive). Teach Navi your headlights, high beams, reverse, doors and more in Car data, and see every number from the car live. Blinker learning fixed.",
+ "notes": "Car data names your car's numbers (doors, climate, trip computer) from the CAN box's decoder. Brake lights on the map come on when the car slows firmly.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
