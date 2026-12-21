@@ -1,7 +1,7 @@
 {
- "versionCode": 141,
- "versionName": "1.41",
+ "versionCode": 142,
+ "versionName": "1.42",
  "size": 23605389,
- "notes": "Car data names your car's numbers (doors, climate, trip computer) from the CAN box's decoder. Brake lights on the map come on when the car slows firmly.",
+ "notes": "Car data listens to more of the car's numbers, with an \"Only changes\" view to find the blinkers and lights.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
