@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "1.58",
+  "versionCode": 159,
+  "versionName": "1.59",
   "size": 23680981,
-  "notes": "Radio: a fuller radio log (Settings \u2192 Car \u2192 Radio log) to fix the station display and favorites.",
+  "notes": "Radio log: newest first, stays where you scroll, with Refresh and Copy.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
