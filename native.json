@@ -1,7 +1,7 @@
 {
- "versionCode": 144,
- "versionName": "1.44",
- "size": 23627713,
- "notes": "Signaled turns get the full turn view. Smoother car movement without a route. Map data refreshes monthly.",
+ "versionCode": 145,
+ "versionName": "1.45",
+ "size": 23627709,
+ "notes": "Widgets keep their size and never go off screen or over each other or the app's buttons.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
