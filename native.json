@@ -1,7 +1,7 @@
 {
- "versionCode": 149,
- "versionName": "1.49",
- "size": 23644097,
- "notes": "Smoother turning with the gyroscope, instant rerouting when you signal off the route, and a performance report after each drive.",
+ "versionCode": 150,
+ "versionName": "1.50",
+ "size": 23648061,
+ "notes": "Headlights and high beams on your car on the map, tidier Settings, and a more consistent look.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
