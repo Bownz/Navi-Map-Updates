@@ -1,7 +1,7 @@
 {
- "versionCode": 150,
- "versionName": "1.50",
- "size": 23648061,
- "notes": "Headlights and high beams on your car on the map, tidier Settings, and a more consistent look.",
+ "versionCode": 151,
+ "versionName": "1.51",
+ "size": 23648217,
+ "notes": "Fixes music skipping on the head unit while the map is busy.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
