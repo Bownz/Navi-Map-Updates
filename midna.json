@@ -1,6 +1,7 @@
 {
- "versionName": "1.7.7",
- "size": 5420782,
- "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
- "versionCode": 27
+  "versionName": "1.7.8",
+  "size": 5420786,
+  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
+  "versionCode": 28,
+  "notes": "In a car room, the car's FM radio shows as the station. Songs you add wait in the queue."
 }
