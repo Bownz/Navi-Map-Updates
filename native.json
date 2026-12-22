@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "1.57",
-  "size": 23680985,
-  "notes": "Radio fixes: FM stations show correctly (not AM), favorites tune, and a Radio log in Settings \u2192 Car for troubleshooting.",
+  "versionCode": 158,
+  "versionName": "1.58",
+  "size": 23680981,
+  "notes": "Radio: a fuller radio log (Settings \u2192 Car \u2192 Radio log) to fix the station display and favorites.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
