@@ -1,7 +1,7 @@
 {
- "versionCode": 145,
- "versionName": "1.45",
- "size": 23627709,
- "notes": "Widgets keep their size and never go off screen or over each other or the app's buttons.",
+ "versionCode": 146,
+ "versionName": "1.46",
+ "size": 23644097,
+ "notes": "Bigger music buttons, a progress line and playing bars on the music card.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
