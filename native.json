@@ -1,7 +1,7 @@
 {
- "versionCode": 151,
- "versionName": "1.51",
+ "versionCode": 152,
+ "versionName": "1.52",
  "size": 23648217,
- "notes": "Fixes music skipping on the head unit while the map is busy.",
+ "notes": "Forget what Navi learned about your car, and smarter brake learning.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
