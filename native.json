@@ -1,7 +1,7 @@
 {
-  "versionCode": 156,
-  "versionName": "1.56",
+  "versionCode": 157,
+  "versionName": "1.57",
   "size": 23680985,
-  "notes": "Car room moved to a button at the top of Midna. Passengers see the radio station when you're on FM, and their songs ask before switching back. Search opens with a big microphone.",
+  "notes": "Radio fixes: FM stations show correctly (not AM), favorites tune, and a Radio log in Settings \u2192 Car for troubleshooting.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
