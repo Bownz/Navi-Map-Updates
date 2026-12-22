@@ -1,7 +1,7 @@
 {
- "versionCode": 153,
- "versionName": "1.53",
- "size": 23648213,
- "notes": "Download the whole county's map for no-signal areas, and the weather says how old it is when it can't update.",
- "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
+  "versionCode": 154,
+  "versionName": "1.54",
+  "size": 23664597,
+  "notes": "Switch between Midna and the car's FM radio from the music card (or say \"play the radio\" / \"back to Midna\"). Shows the station, frequency and RDS text; next seeks.",
+  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
