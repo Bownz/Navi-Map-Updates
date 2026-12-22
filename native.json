@@ -1,7 +1,7 @@
 {
- "versionCode": 147,
- "versionName": "1.47",
- "size": 23644097,
- "notes": "Slimmer music card with big play and next buttons, and playing bars over the album art.",
+ "versionCode": 148,
+ "versionName": "1.48",
+ "size": 23644093,
+ "notes": "Updates now download in the background and wait, saved, until you install them.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
