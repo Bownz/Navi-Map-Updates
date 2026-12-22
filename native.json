@@ -1,7 +1,7 @@
 {
- "versionCode": 146,
- "versionName": "1.46",
+ "versionCode": 147,
+ "versionName": "1.47",
  "size": 23644097,
- "notes": "Bigger music buttons, a progress line and playing bars on the music card.",
+ "notes": "Slimmer music card with big play and next buttons, and playing bars over the album art.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
