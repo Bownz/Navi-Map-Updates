@@ -1,7 +1,7 @@
 {
- "versionCode": 152,
- "versionName": "1.52",
- "size": 23648217,
- "notes": "Forget what Navi learned about your car, and smarter brake learning.",
+ "versionCode": 153,
+ "versionName": "1.53",
+ "size": 23648213,
+ "notes": "Download the whole county's map for no-signal areas, and the weather says how old it is when it can't update.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
