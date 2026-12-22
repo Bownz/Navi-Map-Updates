@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "1.54",
-  "size": 23664597,
-  "notes": "Switch between Midna and the car's FM radio from the music card (or say \"play the radio\" / \"back to Midna\"). Shows the station, frequency and RDS text; next seeks.",
+  "versionCode": 155,
+  "versionName": "1.55",
+  "size": 23664601,
+  "notes": "FM radio built into Midna's player: a Radio tab with the station, seek and fine-tune, and your favorite stations. The map card switches between Midna and the radio.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
