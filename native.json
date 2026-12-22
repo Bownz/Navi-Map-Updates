@@ -1,7 +1,7 @@
 {
- "versionCode": 143,
- "versionName": "1.43",
- "size": 23608077,
- "notes": "Survey mode no longer slows the map down.",
+ "versionCode": 144,
+ "versionName": "1.44",
+ "size": 23627713,
+ "notes": "Signaled turns get the full turn view. Smoother car movement without a route. Map data refreshes monthly.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
