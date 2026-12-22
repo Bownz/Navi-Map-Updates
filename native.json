@@ -1,7 +1,7 @@
 {
- "versionCode": 148,
- "versionName": "1.48",
- "size": 23644093,
- "notes": "Updates now download in the background and wait, saved, until you install them.",
+ "versionCode": 149,
+ "versionName": "1.49",
+ "size": 23644097,
+ "notes": "Smoother turning with the gyroscope, instant rerouting when you signal off the route, and a performance report after each drive.",
  "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
