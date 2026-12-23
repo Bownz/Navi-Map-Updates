@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "1.90",
-  "size": 24530696,
-  "notes": "The radio's tuning dial always lands on the station and updates the screen, so seek and favorites keep working after it. You can now set your recommended tire pressure, front and rear: Settings, Car, Car data, Tires.",
+  "versionCode": 191,
+  "versionName": "1.91",
+  "size": 24565436,
+  "notes": "The car on the map is now the car on the dashboard: same shape, windows, roof, lights and mirrors.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
