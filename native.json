@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "1.83",
-  "size": 24414280,
-  "notes": "Snow keeps falling when you're stopped, clouds cast shadows on cloudy days, and trees have snow on them in winter. The album cover glows, shows the song's progress and moves with the music. Midna has a like button and you can drag to reorder what's up next. Plus new chimes, pop-ups and a cleaner startup.",
+  "versionCode": 184,
+  "versionName": "1.84",
+  "size": 24414276,
+  "notes": "Tire pressure: on the Car data page, type in what Dudu shows for each tire and Navi looks for the same numbers from the car.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
