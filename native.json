@@ -1,7 +1,7 @@
 {
-  "versionCode": 169,
-  "versionName": "1.69",
+  "versionCode": 170,
+  "versionName": "1.70",
   "size": 23681045,
-  "notes": "Radio: Go direct in the radio log tries several ways to jump straight to a favorite and remembers the one that works.",
+  "notes": "Radio: a power button, the station stays on screen when it's off, and much faster favorites.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
