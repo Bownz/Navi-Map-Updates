@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "1.72",
-  "size": 23681145,
-  "notes": "Radio: removes the level control that could jump loud, quiet favorites, and starting the radio clears Midna's now playing.",
+  "versionCode": 173,
+  "versionName": "1.73",
+  "size": 23681133,
+  "notes": "Radio: Navi now sets the station on the tuner itself. Instant favorites, real seek, fine tuning and station names.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
