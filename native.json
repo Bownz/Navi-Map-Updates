@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "1.66",
+  "versionCode": 167,
+  "versionName": "1.67",
   "size": 23681045,
-  "notes": "Radio: play after pause now uses the head unit's own FM command.",
+  "notes": "Radio: the station on screen is never a guess, and bigger Seek buttons.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
