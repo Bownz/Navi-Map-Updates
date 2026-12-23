@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "1.65",
-  "size": 23681021,
-  "notes": "Radio: favorites show the right station, play after pause brings the radio back.",
+  "versionCode": 166,
+  "versionName": "1.66",
+  "size": 23681045,
+  "notes": "Radio: play after pause now uses the head unit's own FM command.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
