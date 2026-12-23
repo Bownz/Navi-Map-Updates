@@ -1,7 +1,7 @@
 {
-  "versionCode": 189,
-  "versionName": "1.89",
+  "versionCode": 190,
+  "versionName": "1.90",
   "size": 24530696,
-  "notes": "The app list checks for new apps every time you open it, with your last four apps in a row at the top. Hold an app for app info, uninstall, hide, or to open it beside the map; hidden apps are at the bottom. On phones, panels are now sheets that rise from the bottom: pull down to close.",
+  "notes": "The radio's tuning dial always lands on the station and updates the screen, so seek and favorites keep working after it. You can now set your recommended tire pressure, front and rear: Settings, Car, Car data, Tires.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
