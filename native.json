@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "1.81",
-  "size": 24375356,
-  "notes": "Music on the media channel: in Settings > Car > Sound, install the small navigation helper, then pick \"Navi Native navigation\" as the navigation app in Dudu's settings. It opens Navi, and Midna's music stops counting as directions.",
+  "versionCode": 182,
+  "versionName": "1.82",
+  "size": 24391740,
+  "notes": "The music widget is now the album cover: tap to play or pause, swipe to skip, and the title slides out when the song changes. Pull the player out by its handle at the edge of the screen. New radio page with a tuning dial, one-tap favorites, and AM.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
