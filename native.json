@@ -1,7 +1,7 @@
 {
-  "versionCode": 192,
-  "versionName": "1.92",
-  "size": 24597688,
-  "notes": "The car on the map looks real: proper headlights and taillights that glow, a shaped back end with exhaust tips, door lines, and paint and glass that follow the sun, clouds and night.",
+  "versionCode": 193,
+  "versionName": "1.93",
+  "size": 24614072,
+  "notes": "All new Settings, for Navi and Midna in one place: pages at the side, smoother controls, and a live view of your car on the map while you pick its color. Midna's own gear is gone. Navi's colors now go light by day and dark at night (Settings, Look, Navi's colors, to turn that off).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
