@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "1.76",
-  "size": 23681133,
-  "notes": "Radio: runs without the stock app, a radio-only level to match your music, Seek stops on real stations, and favorites as a list.",
+  "versionCode": 177,
+  "versionName": "1.77",
+  "size": 23697517,
+  "notes": "Radio: favorites are behind the list icon at the bottom right, like Up next. Seek is quiet while it searches. The radio level control is gone (the radio ignored it). New: Record test in Settings > Car > Radio log.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
