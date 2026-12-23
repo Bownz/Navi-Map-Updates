@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "1.84",
-  "size": 24414276,
-  "notes": "Tire pressure: on the Car data page, type in what Dudu shows for each tire and Navi looks for the same numbers from the car.",
+  "versionCode": 185,
+  "versionName": "1.85",
+  "size": 24414280,
+  "notes": "Tire pressure now comes straight from your Camry, with nothing to set up. See it on the Car data page, under Tires.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
