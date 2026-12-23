@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "1.93",
+  "versionCode": 194,
+  "versionName": "1.94",
   "size": 24614072,
-  "notes": "All new Settings, for Navi and Midna in one place: pages at the side, smoother controls, and a live view of your car on the map while you pick its color. Midna's own gear is gone. Navi's colors now go light by day and dark at night (Settings, Look, Navi's colors, to turn that off).",
+  "notes": "A new map screen: one bar along the bottom with your speed and the limit, the next turn, the song, search, the car and apps. Tap the song to pull Midna in. Apps open straight from the bar as a list at the side: most used on top, then A to Z. The time, weather and miles left are in the top corner, and your arrival time when following directions. Zoom and 3D buttons appear when you touch the map.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
