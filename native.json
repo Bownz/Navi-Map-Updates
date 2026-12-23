@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "1.73",
+  "versionCode": 174,
+  "versionName": "1.74",
   "size": 23681133,
-  "notes": "Radio: Navi now sets the station on the tuner itself. Instant favorites, real seek, fine tuning and station names.",
+  "notes": "Radio: Navi sets the station on the tuner itself (instant favorites, real seek, fine tuning, station names), plus a sound test in the radio log.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
