@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "1.71",
-  "size": 23681045,
-  "notes": "Radio: a level control on the Radio tab, so the radio isn't louder than your music.",
+  "versionCode": 172,
+  "versionName": "1.72",
+  "size": 23681145,
+  "notes": "Radio: removes the level control that could jump loud, quiet favorites, and starting the radio clears Midna's now playing.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
