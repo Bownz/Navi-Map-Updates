@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "1.68",
+  "versionCode": 169,
+  "versionName": "1.69",
   "size": 23681045,
-  "notes": "Radio: FM / AM switch, AM favorites, and a one-tap way back to Midna's music.",
+  "notes": "Radio: Go direct in the radio log tries several ways to jump straight to a favorite and remembers the one that works.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
