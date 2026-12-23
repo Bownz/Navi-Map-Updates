@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "1.60",
+  "versionCode": 161,
+  "versionName": "1.61",
   "size": 23681021,
-  "notes": "Radio: wakes the head unit's radio app so seek and favorites tune and the station on screen updates.",
+  "notes": "Radio: Seek works like the steering wheel buttons, favorites find their station, and test buttons in the radio log.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
