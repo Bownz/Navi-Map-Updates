@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "1.94",
+  "versionCode": 195,
+  "versionName": "1.95",
   "size": 24614072,
-  "notes": "A new map screen: one bar along the bottom with your speed and the limit, the next turn, the song, search, the car and apps. Tap the song to pull Midna in. Apps open straight from the bar as a list at the side: most used on top, then A to Z. The time, weather and miles left are in the top corner, and your arrival time when following directions. Zoom and 3D buttons appear when you touch the map.",
+  "notes": "The app list shows all your apps again (with only a few used so far, it stayed empty under the top row). No clock in the corner; miles until empty stays there, on a route too.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
