@@ -1,7 +1,7 @@
 {
-  "versionCode": 191,
-  "versionName": "1.91",
-  "size": 24565436,
-  "notes": "The car on the map is now the car on the dashboard: same shape, windows, roof, lights and mirrors.",
+  "versionCode": 192,
+  "versionName": "1.92",
+  "size": 24597688,
+  "notes": "The car on the map looks real: proper headlights and taillights that glow, a shaped back end with exhaust tips, door lines, and paint and glass that follow the sun, clouds and night.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
