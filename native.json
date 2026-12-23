@@ -1,7 +1,7 @@
 {
-  "versionCode": 179,
-  "versionName": "1.79",
-  "size": 23681133,
-  "notes": "New: Radio level on the Radio tab turns down only the radio, using the head unit's own sound chip. Your music and the volume number stay as they are. Music boost and the record test are gone.",
+  "versionCode": 180,
+  "versionName": "1.80",
+  "size": 23697517,
+  "notes": "New: Midna > Settings > Music has a slider for the head unit's own music level. It only moves when you drag it.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
