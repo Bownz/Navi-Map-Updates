@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "1.75",
+  "versionCode": 176,
+  "versionName": "1.76",
   "size": 23681133,
-  "notes": "Radio: a switch to run the radio without the stock app (Settings > Car > Radio log).",
+  "notes": "Radio: runs without the stock app, a radio-only level to match your music, Seek stops on real stations, and favorites as a list.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
