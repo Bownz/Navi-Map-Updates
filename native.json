@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "1.67",
+  "versionCode": 168,
+  "versionName": "1.68",
   "size": 23681045,
-  "notes": "Radio: the station on screen is never a guess, and bigger Seek buttons.",
+  "notes": "Radio: FM / AM switch, AM favorites, and a one-tap way back to Midna's music.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
