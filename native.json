@@ -1,7 +1,7 @@
 {
-  "versionCode": 195,
-  "versionName": "1.95",
-  "size": 24614072,
-  "notes": "The app list shows all your apps again (with only a few used so far, it stayed empty under the top row). No clock in the corner; miles until empty stays there, on a route too.",
+  "versionCode": 196,
+  "versionName": "1.96",
+  "size": 24611576,
+  "notes": "Midna opens properly after you fold, unfold or turn your phone (it could leave an empty space). No more windows on the buildings at night.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
