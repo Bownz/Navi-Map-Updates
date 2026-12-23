@@ -1,7 +1,7 @@
 {
-  "versionCode": 186,
-  "versionName": "1.86",
-  "size": 24430664,
-  "notes": "The car dashboard: tap Car on the side bar. Your Camry from above with its lights, blinkers, doors and tire pressures live, beside your speed and miles left. Lights, blinkers and speed now come straight from the car, with nothing to teach.",
+  "versionCode": 188,
+  "versionName": "1.88",
+  "size": 24514272,
+  "notes": "A faster map that only draws what you can see, a new car model with a choice of colors, real snow on the ground, wet roads in the rain, rippling water and lit windows in town at night. The dashboard fits beside Midna, shows tire pressure to a tenth, and has weather on its road.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
