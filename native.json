@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "1.77",
+  "versionCode": 178,
+  "versionName": "1.78",
   "size": 23697517,
-  "notes": "Radio: favorites are behind the list icon at the bottom right, like Up next. Seek is quiet while it searches. The radio level control is gone (the radio ignored it). New: Record test in Settings > Car > Radio log.",
+  "notes": "New: Music boost (Midna > Settings > Music) turns your music up to match the FM radio. The radio Record test now asks for the tuner input by name.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
