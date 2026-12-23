@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "1.80",
-  "size": 23697517,
-  "notes": "New: Midna > Settings > Music has a slider for the head unit's own music level. It only moves when you drag it.",
+  "versionCode": 181,
+  "versionName": "1.81",
+  "size": 24375356,
+  "notes": "Music on the media channel: in Settings > Car > Sound, install the small navigation helper, then pick \"Navi Native navigation\" as the navigation app in Dudu's settings. It opens Navi, and Midna's music stops counting as directions.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
