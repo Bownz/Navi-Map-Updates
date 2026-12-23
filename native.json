@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "1.78",
-  "size": 23697517,
-  "notes": "New: Music boost (Midna > Settings > Music) turns your music up to match the FM radio. The radio Record test now asks for the tuner input by name.",
+  "versionCode": 179,
+  "versionName": "1.79",
+  "size": 23681133,
+  "notes": "New: Radio level on the Radio tab turns down only the radio, using the head unit's own sound chip. Your music and the volume number stay as they are. Music boost and the record test are gone.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
