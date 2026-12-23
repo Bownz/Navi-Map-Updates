@@ -1,7 +1,7 @@
 {
-  "versionCode": 185,
-  "versionName": "1.85",
-  "size": 24414280,
-  "notes": "Tire pressure now comes straight from your Camry, with nothing to set up. See it on the Car data page, under Tires.",
+  "versionCode": 186,
+  "versionName": "1.86",
+  "size": 24430664,
+  "notes": "The car dashboard: tap Car on the side bar. Your Camry from above with its lights, blinkers, doors and tire pressures live, beside your speed and miles left. Lights, blinkers and speed now come straight from the car, with nothing to teach.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
