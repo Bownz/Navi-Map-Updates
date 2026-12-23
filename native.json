@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "1.59",
-  "size": 23680981,
-  "notes": "Radio log: newest first, stays where you scroll, with Refresh and Copy.",
+  "versionCode": 160,
+  "versionName": "1.60",
+  "size": 23681021,
+  "notes": "Radio: wakes the head unit's radio app so seek and favorites tune and the station on screen updates.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
