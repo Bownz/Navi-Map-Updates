@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "1.61",
+  "versionCode": 162,
+  "versionName": "1.62",
   "size": 23681021,
-  "notes": "Radio: Seek works like the steering wheel buttons, favorites find their station, and test buttons in the radio log.",
+  "notes": "Radio: Seek and Tune work and the station on screen follows; play after pause wakes the radio.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
