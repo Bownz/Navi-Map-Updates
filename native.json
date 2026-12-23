@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "1.82",
-  "size": 24391740,
-  "notes": "The music widget is now the album cover: tap to play or pause, swipe to skip, and the title slides out when the song changes. Pull the player out by its handle at the edge of the screen. New radio page with a tuning dial, one-tap favorites, and AM.",
+  "versionCode": 183,
+  "versionName": "1.83",
+  "size": 24414280,
+  "notes": "Snow keeps falling when you're stopped, clouds cast shadows on cloudy days, and trees have snow on them in winter. The album cover glows, shows the song's progress and moves with the music. Midna has a like button and you can drag to reorder what's up next. Plus new chimes, pop-ups and a cleaner startup.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
