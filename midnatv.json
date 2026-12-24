@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.0",
+  "versionName": "1.8.1",
   "size": 4703043,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/MidnaTV.apk",
-  "versionCode": 30,
-  "notes": "Songs marked made for kids (like Despicable Me's) should play now, and a song that won't load no longer leaves Midna stuck."
+  "versionCode": 31,
+  "notes": "Search puts the song you most likely mean first. Songs that were slow to load should start sooner."
 }
