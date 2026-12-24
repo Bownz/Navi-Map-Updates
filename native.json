@@ -1,7 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "2.01",
+  "versionCode": 202,
+  "versionName": "2.02",
   "size": 24631532,
-  "notes": "The bar stays the same size whatever song is playing. Long titles scroll.",
+  "notes": "The dashboard opens in a window, the same size as Settings. Both leave more map at the sides: tap it to close them. Music and radio stop when the car is off and you open the door, even if your car doesn't send its engine speed; you can also teach it in Car data, Ignition.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
