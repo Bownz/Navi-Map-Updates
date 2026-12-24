@@ -1,7 +1,7 @@
 {
-  "versionCode": 199,
-  "versionName": "1.99",
-  "size": 24629732,
-  "notes": "The app drawer opens up out of the bar instead of sliding in from the side. Turning the car off and opening a door stops the music, and now the radio too.",
+  "versionCode": 200,
+  "versionName": "2.00",
+  "size": 24631528,
+  "notes": "Your car remembers where it's parked and which way it points, and stays put until you drive. In drive-thrus and parking lots it follows the lane instead of turning sideways. A narrower app drawer, and thin lines on the bar between your speed, the music and the buttons.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
