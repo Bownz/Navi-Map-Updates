@@ -1,7 +1,7 @@
 {
-  "versionCode": 212,
-  "versionName": "2.12",
-  "size": 24729864,
-  "notes": "In Midna's player, the artist's name now has an arrow and lights up when you tap it.",
+  "versionCode": 213,
+  "versionName": "2.13",
+  "size": 24781672,
+  "notes": "Survey speed paths, the route line and your car now follow the road exactly as it's drawn, curves included.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
