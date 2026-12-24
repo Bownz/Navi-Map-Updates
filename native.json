@@ -1,7 +1,7 @@
 {
-  "versionCode": 213,
-  "versionName": "2.13",
-  "size": 24781672,
-  "notes": "Survey speed paths, the route line and your car now follow the road exactly as it's drawn, curves included.",
+  "versionCode": 214,
+  "versionName": "2.14",
+  "size": 24813124,
+  "notes": "Roads are drawn in their real shapes in St. Lawrence County: true widths, rounded corners, crosswalks where they're painted. Footpaths and parking lots too. Settings has an offline copy (5 MB).",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
