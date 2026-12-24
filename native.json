@@ -1,7 +1,7 @@
 {
-  "versionCode": 215,
-  "versionName": "2.15",
-  "size": 24813296,
-  "notes": "Wide intersections, turn lanes and one-way streets are drawn at their true width, and crosswalk bars slant the way they're painted.",
+  "versionCode": 216,
+  "versionName": "2.16",
+  "size": 24816792,
+  "notes": "Roads that aren't really there (42 stretches across fields, yards and water) are gone from the map, and Navi no longer gives directions along them.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
