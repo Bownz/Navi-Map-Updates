@@ -1,7 +1,7 @@
 {
-  "versionName": "1.7.9",
-  "size": 5559731,
+  "versionName": "1.8.0",
+  "size": 5559727,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 29,
-  "notes": "A new icon: a lantern in the woods at dusk, with a note in its flame."
+  "versionCode": 30,
+  "notes": "Songs marked made for kids (like Despicable Me's) should play now, and a song that won't load no longer leaves Midna stuck. Pull down at the top of Home to refresh."
 }
