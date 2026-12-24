@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.4",
+  "versionName": "1.8.5",
   "size": 4768579,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/MidnaTV.apk",
-  "versionCode": 34,
-  "notes": "A new way to load songs that wouldn't play, like the Despicable Me ones."
+  "versionCode": 35,
+  "notes": "Keeps the TV on the same version as the phone. Nothing new on the TV this time."
 }

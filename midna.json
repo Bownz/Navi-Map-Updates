@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.4",
-  "size": 5641651,
+  "versionName": "1.8.5",
+  "size": 5625263,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 34,
-  "notes": "A new way to load songs that wouldn't play, like the Despicable Me ones. Tap the artist's name in the player to open their page. The night mode button is gone from the top."
+  "versionCode": 35,
+  "notes": "In the player, the artist's name now has an arrow and lights up when you tap it."
 }
