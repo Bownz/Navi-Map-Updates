@@ -1,7 +1,7 @@
 {
-  "versionCode": 202,
-  "versionName": "2.02",
-  "size": 24631532,
-  "notes": "The dashboard opens in a window, the same size as Settings. Both leave more map at the sides: tap it to close them. Music and radio stop when the car is off and you open the door, even if your car doesn't send its engine speed; you can also teach it in Car data, Ignition.",
+  "versionCode": 203,
+  "versionName": "2.03",
+  "size": 24631564,
+  "notes": "Settings and the dashboard sit above the bar, and the bar keeps working under them. The app drawer opens at its button and leaves Midna open. New: Restart Navi, in Updates and help. Album covers that didn't load try again.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
