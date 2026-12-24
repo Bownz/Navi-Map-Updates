@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "2.00",
-  "size": 24631528,
-  "notes": "Your car remembers where it's parked and which way it points, and stays put until you drive. In drive-thrus and parking lots it follows the lane instead of turning sideways. A narrower app drawer, and thin lines on the bar between your speed, the music and the buttons.",
+  "versionCode": 201,
+  "versionName": "2.01",
+  "size": 24631532,
+  "notes": "The bar stays the same size whatever song is playing. Long titles scroll.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
