@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.3",
-  "size": 4719427,
+  "versionName": "1.8.4",
+  "size": 4768579,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/MidnaTV.apk",
-  "versionCode": 33,
-  "notes": "Search finds the well-known song now, even when YouTube leaves it off its own list."
+  "versionCode": 34,
+  "notes": "A new way to load songs that wouldn't play, like the Despicable Me ones."
 }
