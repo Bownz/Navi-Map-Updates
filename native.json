@@ -1,7 +1,7 @@
 {
-  "versionCode": 203,
-  "versionName": "2.03",
+  "versionCode": 204,
+  "versionName": "2.04",
   "size": 24631564,
-  "notes": "Settings and the dashboard sit above the bar, and the bar keeps working under them. The app drawer opens at its button and leaves Midna open. New: Restart Navi, in Updates and help. Album covers that didn't load try again.",
+  "notes": "On a route the bar is calmer: a bigger turn, your song as its cover and pause. In the car the buttons are at your end and the speed at the other (Settings, Look, to swap them back). Settings opens beside Midna instead of closing it.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
