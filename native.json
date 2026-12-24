@@ -1,7 +1,7 @@
 {
-  "versionCode": 218,
-  "versionName": "2.18",
+  "versionCode": 219,
+  "versionName": "2.19",
   "size": 24843564,
-  "notes": "Lane markings: center lines, edge lines, lane dividers and stop lines on the main roads across St. Lawrence County, traced from state aerial photos.",
+  "notes": "Downtown roads no longer cover the sidewalks. New road data now shows up the next time the app starts instead of up to a day later.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
