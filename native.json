@@ -1,7 +1,7 @@
 {
-  "versionCode": 216,
-  "versionName": "2.16",
-  "size": 24816792,
-  "notes": "Roads that aren't really there (42 stretches across fields, yards and water) are gone from the map, and Navi no longer gives directions along them.",
+  "versionCode": 217,
+  "versionName": "2.17",
+  "size": 24822436,
+  "notes": "Smoother turns: the route line, the turn arrow and your car sweep around corners instead of pivoting. Roads that change name no longer have a notch where they meet.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
