@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "1.97",
-  "size": 24627960,
-  "notes": "Add favorites: tap search, then Add a favorite (hold one to rename or remove it). Places in the search list open when you tap them. Your spot on the map no longer jumps to a wrong place miles away. Midna's door and ignition rules use the car data Navi already has.",
+  "versionCode": 198,
+  "versionName": "1.98",
+  "size": 24629736,
+  "notes": "High beams shine up the road (they were pointing backward). Midna only slides when you pull its handle; swiping on the player no longer moves it.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
