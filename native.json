@@ -1,7 +1,7 @@
 {
-  "versionCode": 214,
-  "versionName": "2.14",
-  "size": 24813124,
-  "notes": "Roads are drawn in their real shapes in St. Lawrence County: true widths, rounded corners, crosswalks where they're painted. Footpaths and parking lots too. Settings has an offline copy (5 MB).",
+  "versionCode": 215,
+  "versionName": "2.15",
+  "size": 24813296,
+  "notes": "Wide intersections, turn lanes and one-way streets are drawn at their true width, and crosswalk bars slant the way they're painted.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
