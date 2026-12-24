@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.2",
+  "versionName": "1.8.3",
   "size": 5576115,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 32,
-  "notes": "Fixed the wrong thing playing for some songs. If a song won't load, only another copy with the same title, artist and length is used. Otherwise the song is skipped."
+  "versionCode": 33,
+  "notes": "Search finds the well-known song now, even when YouTube leaves it off its own list."
 }
