@@ -1,7 +1,7 @@
 {
-  "versionCode": 209,
-  "versionName": "2.09",
-  "size": 24664332,
-  "notes": "Fixed Midna playing the wrong thing for some songs. If a song won't load, it only uses another copy with the same title, artist and length. Otherwise it skips the song.",
+  "versionCode": 210,
+  "versionName": "2.10",
+  "size": 24664328,
+  "notes": "Midna's search finds the well-known song now, even when YouTube leaves it off its own list.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
