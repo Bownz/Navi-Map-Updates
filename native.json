@@ -1,7 +1,7 @@
 {
-  "versionCode": 217,
-  "versionName": "2.17",
-  "size": 24822436,
-  "notes": "Smoother turns: the route line, the turn arrow and your car sweep around corners instead of pivoting. Roads that change name no longer have a notch where they meet.",
+  "versionCode": 218,
+  "versionName": "2.18",
+  "size": 24843564,
+  "notes": "Lane markings: center lines, edge lines, lane dividers and stop lines on the main roads across St. Lawrence County, traced from state aerial photos.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
