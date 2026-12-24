@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.1",
+  "versionName": "1.8.2",
   "size": 5576115,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 31,
-  "notes": "Search puts the song you most likely mean first. Songs that were slow to load should start sooner."
+  "versionCode": 32,
+  "notes": "Fixed the wrong thing playing for some songs. If a song won't load, only another copy with the same title, artist and length is used. Otherwise the song is skipped."
 }
