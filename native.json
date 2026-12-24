@@ -1,7 +1,7 @@
 {
-  "versionCode": 206,
-  "versionName": "2.06",
+  "versionCode": 207,
+  "versionName": "2.07",
   "size": 24647948,
-  "notes": "Tap the album cover to play or pause, swipe it to skip, hold it to open Midna. The shadow behind your speed is gone.",
+  "notes": "Songs marked made for kids (like Despicable Me's) should play now, and a song that won't load no longer leaves Midna stuck. Pull down at the top of Midna's home to refresh. The recenter button comes back after folding or unfolding.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
