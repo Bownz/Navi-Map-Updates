@@ -1,7 +1,7 @@
 {
-  "versionCode": 205,
-  "versionName": "2.05",
-  "size": 24647944,
-  "notes": "No more bar: your speed is under your car, the buttons are bottom left, and music is just the album cover, which opens to show the title and artist when a new song starts. The next turn is top left. The dashboard is now about your car and tires, much bigger. The old bar is in Settings, Look.",
+  "versionCode": 206,
+  "versionName": "2.06",
+  "size": 24647948,
+  "notes": "Tap the album cover to play or pause, swipe it to skip, hold it to open Midna. The shadow behind your speed is gone.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
