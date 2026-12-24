@@ -1,7 +1,7 @@
 {
-  "versionCode": 208,
-  "versionName": "2.08",
+  "versionCode": 209,
+  "versionName": "2.09",
   "size": 24664332,
-  "notes": "Midna's search puts the song you most likely mean first. Songs that were slow to load, like the Despicable Me ones, should start sooner, and right away the next time.",
+  "notes": "Fixed Midna playing the wrong thing for some songs. If a song won't load, it only uses another copy with the same title, artist and length. Otherwise it skips the song.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
