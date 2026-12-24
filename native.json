@@ -1,7 +1,7 @@
 {
-  "versionCode": 196,
-  "versionName": "1.96",
-  "size": 24611576,
-  "notes": "Midna opens properly after you fold, unfold or turn your phone (it could leave an empty space). No more windows on the buildings at night.",
+  "versionCode": 197,
+  "versionName": "1.97",
+  "size": 24627960,
+  "notes": "Add favorites: tap search, then Add a favorite (hold one to rename or remove it). Places in the search list open when you tap them. Your spot on the map no longer jumps to a wrong place miles away. Midna's door and ignition rules use the car data Navi already has.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
