@@ -1,7 +1,7 @@
 {
-  "versionCode": 219,
-  "versionName": "2.19",
-  "size": 24843564,
-  "notes": "Downtown roads no longer cover the sidewalks. New road data now shows up the next time the app starts instead of up to a day later.",
+  "versionCode": 220,
+  "versionName": "2.20",
+  "size": 24843760,
+  "notes": "Roads no longer pinch or jog, sidewalks meet the curb, and lane lines are off unless you turn them on in Settings, Map.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
