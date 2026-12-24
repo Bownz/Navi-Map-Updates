@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "2.07",
-  "size": 24647948,
-  "notes": "Songs marked made for kids (like Despicable Me's) should play now, and a song that won't load no longer leaves Midna stuck. Pull down at the top of Midna's home to refresh. The recenter button comes back after folding or unfolding.",
+  "versionCode": 208,
+  "versionName": "2.08",
+  "size": 24664332,
+  "notes": "Midna's search puts the song you most likely mean first. Songs that were slow to load, like the Despicable Me ones, should start sooner, and right away the next time.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
