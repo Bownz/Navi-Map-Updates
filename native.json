@@ -1,7 +1,7 @@
 {
-  "versionCode": 222,
-  "versionName": "2.22",
-  "size": 24873308,
-  "notes": "Street sidewalks are no longer drawn, so streets look cleaner. Footpaths stay. House numbers and business icons now move with their buildings.",
+  "versionCode": 223,
+  "versionName": "2.23",
+  "size": 24875200,
+  "notes": "Arrival time no longer drifts: slow village stretches and fast highway are each counted at their own speed. Road edges are more accurate in Canton, Gouverneur and the villages.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
