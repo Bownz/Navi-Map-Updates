@@ -1,7 +1,7 @@
 {
-  "versionCode": 220,
-  "versionName": "2.20",
-  "size": 24843760,
-  "notes": "Roads no longer pinch or jog, sidewalks meet the curb, and lane lines are off unless you turn them on in Settings, Map.",
+  "versionCode": 221,
+  "versionName": "2.21",
+  "size": 24848692,
+  "notes": "Buildings in the towns now stand where they really are, placed from the state's laser scan, with full-width sidewalks in front of them.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
