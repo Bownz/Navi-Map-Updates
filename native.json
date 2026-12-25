@@ -1,7 +1,7 @@
 {
-  "versionCode": 221,
-  "versionName": "2.21",
-  "size": 24848692,
-  "notes": "Buildings in the towns now stand where they really are, placed from the state's laser scan, with full-width sidewalks in front of them.",
+  "versionCode": 222,
+  "versionName": "2.22",
+  "size": 24873308,
+  "notes": "Street sidewalks are no longer drawn, so streets look cleaner. Footpaths stay. House numbers and business icons now move with their buildings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
