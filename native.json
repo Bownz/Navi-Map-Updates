@@ -1,7 +1,7 @@
 {
-  "versionCode": 233,
-  "versionName": "2.33",
-  "size": 24964985,
-  "notes": "On a phone, taps near the bottom of Settings no longer press the bar underneath.",
+  "versionCode": 234,
+  "versionName": "2.34",
+  "size": 24964977,
+  "notes": "Album art no longer stays from an earlier song. A new song's cover grows for a few seconds, and a new speed limit pops out.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
