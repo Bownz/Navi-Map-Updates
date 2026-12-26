@@ -1,7 +1,7 @@
 {
-  "versionCode": 227,
-  "versionName": "2.27",
-  "size": 24955566,
-  "notes": "The Coast day map no longer has gold lines on the roads.",
+  "versionCode": 228,
+  "versionName": "2.28",
+  "size": 24956154,
+  "notes": "Coast day map: pale yellow highways, softer buildings, cooler gray land, smooth railroads, bigger town names and a cyan destination pin.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
