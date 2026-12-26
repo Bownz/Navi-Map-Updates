@@ -1,7 +1,7 @@
 {
-  "versionCode": 235,
-  "versionName": "2.35",
-  "size": 24964981,
-  "notes": "On a phone, tap anywhere outside Midna to close it.",
+  "versionCode": 236,
+  "versionName": "2.36",
+  "size": 24981369,
+  "notes": "Smoother all over: cards glide, a place turns into your route and then your next turn, and arriving shows your trip. Everything moves the same way now.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
