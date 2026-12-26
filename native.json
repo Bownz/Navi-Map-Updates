@@ -1,7 +1,7 @@
 {
-  "versionCode": 231,
-  "versionName": "2.31",
-  "size": 24956158,
-  "notes": "New speed limit picker that opens from the speed pill. Stopped? Tap where the pill was to bring it back. Settings, Downloads now has your map and your music in one place.",
+  "versionCode": 232,
+  "versionName": "2.32",
+  "size": 24964989,
+  "notes": "The Coast map now has a night version. Pick it in Settings, Look, Night map.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
