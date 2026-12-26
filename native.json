@@ -1,7 +1,7 @@
 {
-  "versionCode": 223,
-  "versionName": "2.23",
-  "size": 24875200,
-  "notes": "Arrival time no longer drifts: slow village stretches and fast highway are each counted at their own speed. Road edges are more accurate in Canton, Gouverneur and the villages.",
+  "versionCode": 224,
+  "versionName": "2.24",
+  "size": 24875428,
+  "notes": "Bridges on main roads are drawn at their real width. Main roads within 45 miles of Potsdam are now measured from photos.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
