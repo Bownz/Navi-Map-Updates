@@ -1,7 +1,7 @@
 {
-  "versionCode": 232,
-  "versionName": "2.32",
-  "size": 24964989,
-  "notes": "The Coast map now has a night version. Pick it in Settings, Look, Night map.",
+  "versionCode": 233,
+  "versionName": "2.33",
+  "size": 24964985,
+  "notes": "On a phone, taps near the bottom of Settings no longer press the bar underneath.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
