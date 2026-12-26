@@ -1,7 +1,7 @@
 {
-  "versionCode": 234,
-  "versionName": "2.34",
-  "size": 24964977,
-  "notes": "Album art no longer stays from an earlier song. A new song's cover grows for a few seconds, and a new speed limit pops out.",
+  "versionCode": 235,
+  "versionName": "2.35",
+  "size": 24964981,
+  "notes": "On a phone, tap anywhere outside Midna to close it.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
