@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.5",
-  "size": 5625263,
+  "versionName": "1.8.6",
+  "size": 5641651,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 35,
-  "notes": "In the player, the artist's name now has an arrow and lights up when you tap it."
+  "versionCode": 36,
+  "notes": "A bass slider in Settings, and Even out volume can be turned off for more punch."
 }

@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.5",
+  "versionName": "1.8.6",
   "size": 4768579,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/MidnaTV.apk",
-  "versionCode": 35,
-  "notes": "Keeps the TV on the same version as the phone. Nothing new on the TV this time."
+  "versionCode": 36,
+  "notes": "A bass setting, from Less to Most."
 }
