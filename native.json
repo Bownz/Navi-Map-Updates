@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "2.26",
-  "size": 24955654,
-  "notes": "A new day map, Coast: soft gray towns, bright water, blue buildings, gold lines on the main roads and a purple route. Settings, Look, Day map.",
+  "versionCode": 227,
+  "versionName": "2.27",
+  "size": 24955566,
+  "notes": "The Coast day map no longer has gold lines on the roads.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
