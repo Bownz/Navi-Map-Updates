@@ -1,7 +1,7 @@
 {
-  "versionCode": 236,
-  "versionName": "2.36",
-  "size": 24981369,
-  "notes": "Smoother all over: cards glide, a place turns into your route and then your next turn, and arriving shows your trip. Everything moves the same way now.",
+  "versionCode": 237,
+  "versionName": "2.37",
+  "size": 24981361,
+  "notes": "Settings, Playback: a bass control, and Even out volume can be turned off.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
