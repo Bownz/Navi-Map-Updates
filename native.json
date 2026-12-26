@@ -1,7 +1,7 @@
 {
-  "versionCode": 228,
-  "versionName": "2.28",
+  "versionCode": 229,
+  "versionName": "2.29",
   "size": 24956154,
-  "notes": "Coast day map: pale yellow highways, softer buildings, cooler gray land, smooth railroads, bigger town names and a cyan destination pin.",
+  "notes": "Coast day map: the countryside is a soft green, and towns stay gray.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
