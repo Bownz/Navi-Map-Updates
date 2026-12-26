@@ -1,7 +1,7 @@
 {
-  "versionCode": 230,
-  "versionName": "2.30",
-  "size": 24956154,
-  "notes": "New speedometer: your speed and the limit in one pill, with a row of lights that fills as you near the limit. It shrinks away when you stop and pops back when you drive.",
+  "versionCode": 231,
+  "versionName": "2.31",
+  "size": 24956158,
+  "notes": "New speed limit picker that opens from the speed pill. Stopped? Tap where the pill was to bring it back. Settings, Downloads now has your map and your music in one place.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
