@@ -1,7 +1,7 @@
 {
-  "versionCode": 229,
-  "versionName": "2.29",
+  "versionCode": 230,
+  "versionName": "2.30",
   "size": 24956154,
-  "notes": "Coast day map: the countryside is a soft green, and towns stay gray.",
+  "notes": "New speedometer: your speed and the limit in one pill, with a row of lights that fills as you near the limit. It shrinks away when you stop and pops back when you drive.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
