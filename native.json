@@ -1,7 +1,7 @@
 {
-  "versionCode": 249,
-  "versionName": "2.49",
-  "size": 28552739,
-  "notes": "Silver looks like silver, on the map and on the dashboard (whose car also has its dark windows back). Midna is see-through glass like the app list. Small bars dance on the album cover while music plays. The settings cog is centered.",
+  "versionCode": 250,
+  "versionName": "2.50",
+  "size": 28569711,
+  "notes": "The car gets smaller in the distance when you move the map away, and grows with the road when you zoom in close. Water moves, and keeps moving when the map is still.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
