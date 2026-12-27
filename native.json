@@ -1,7 +1,7 @@
 {
-  "versionCode": 254,
-  "versionName": "2.54",
-  "size": 30666843,
-  "notes": "New experimental HD view: real roofs, building types, sky and weather, seen from behind your car. It's off until you turn it on in Settings, Look; then an HD button sits beside 2D and 3D.",
+  "versionCode": 255,
+  "versionName": "2.55",
+  "size": 30677371,
+  "notes": "HD view: windows stay put on their buildings, the camera stays behind you in lots and drive-thrus, headlights no longer glare on snow, flat roofs on restaurants and shops, truer roof colors, and no more flickering buildings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
