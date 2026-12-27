@@ -1,7 +1,7 @@
 {
-  "versionCode": 243,
-  "versionName": "2.43",
-  "size": 25860679,
-  "notes": "Zoomed out, buildings keep their roofs and one-way main roads no longer disappear. Roads keep the same color as you zoom.",
+  "versionCode": 244,
+  "versionName": "2.44",
+  "size": 26024015,
+  "notes": "The Ogdensburg-Prescott bridge now stands in 3D, with its towers and cables. Driving onto a bridge no longer turns it see-through.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
