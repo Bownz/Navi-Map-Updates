@@ -1,7 +1,7 @@
 {
-  "versionCode": 238,
-  "versionName": "2.38",
-  "size": 24988021,
-  "notes": "See-through glass for everything on the map, four new light themes (Linen, Lilac, Mint, Coral), and a lighter bubble behind the button that's open. Prefer it solid? Settings, Look, Navi's colors.",
+  "versionCode": 239,
+  "versionName": "2.39",
+  "size": 24988097,
+  "notes": "Roads split around traffic islands and turn lanes, all over the county. Every button, bar and sheet is now the same glass, and buttons no longer show through an open sheet.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
