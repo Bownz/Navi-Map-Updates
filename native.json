@@ -1,7 +1,7 @@
 {
-  "versionCode": 248,
-  "versionName": "2.48",
-  "size": 28568003,
-  "notes": "Fixes the lighter square that showed inside the app list, weather and search panels. The frame-rate numbers hide while a panel is open.",
+  "versionCode": 249,
+  "versionName": "2.49",
+  "size": 28552739,
+  "notes": "Silver looks like silver, on the map and on the dashboard (whose car also has its dark windows back). Midna is see-through glass like the app list. Small bars dance on the album cover while music plays. The settings cog is centered.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
