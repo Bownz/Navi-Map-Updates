@@ -1,7 +1,7 @@
 {
-  "versionCode": 244,
-  "versionName": "2.44",
-  "size": 26024015,
-  "notes": "The Ogdensburg-Prescott bridge now stands in 3D, with its towers and cables. Driving onto a bridge no longer turns it see-through.",
+  "versionCode": 245,
+  "versionName": "2.45",
+  "size": 26122183,
+  "notes": "The Massena-Cornwall bridge now stands in 3D, with its towers and cables.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
