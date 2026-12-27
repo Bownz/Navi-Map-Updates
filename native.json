@@ -1,7 +1,7 @@
 {
-  "versionCode": 252,
-  "versionName": "2.52",
-  "size": 28576635,
-  "notes": "Roads no longer change color a few seconds after the map opens when it is raining. Wet roads stay easy to see on the Coast theme.",
+  "versionCode": 254,
+  "versionName": "2.54",
+  "size": 30666843,
+  "notes": "New experimental HD view: real roofs, building types, sky and weather, seen from behind your car. It's off until you turn it on in Settings, Look; then an HD button sits beside 2D and 3D.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
