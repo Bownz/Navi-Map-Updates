@@ -1,7 +1,7 @@
 {
-  "versionCode": 239,
-  "versionName": "2.39",
-  "size": 24988097,
-  "notes": "Roads split around traffic islands and turn lanes, all over the county. Every button, bar and sheet is now the same glass, and buttons no longer show through an open sheet.",
+  "versionCode": 240,
+  "versionName": "2.40",
+  "size": 24990529,
+  "notes": "Bridges line up with the road and sit level with it. Bridges over other roads cross cleanly, and train tracks go under them.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
