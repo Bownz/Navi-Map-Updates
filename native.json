@@ -1,7 +1,7 @@
 {
-  "versionCode": 246,
-  "versionName": "2.46",
-  "size": 28550475,
-  "notes": "On wide roads your car and the route now keep to the right side. Hills in northern New York now use the state laser measurements, so false hills like the one in Ogdensburg are gone.",
+  "versionCode": 247,
+  "versionName": "2.47",
+  "size": 28568003,
+  "notes": "Frosted glass for the car dashboard, Settings and Midna (choose Solid under Settings > Look > Buttons and cards to go back). Brake lights on the dashboard come on once and stay on through a stop, and short dropouts no longer make the headlights flash.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
