@@ -1,7 +1,7 @@
 {
-  "versionCode": 240,
-  "versionName": "2.40",
-  "size": 24990529,
-  "notes": "Bridges line up with the road and sit level with it. Bridges over other roads cross cleanly, and train tracks go under them.",
+  "versionCode": 241,
+  "versionName": "2.41",
+  "size": 24990553,
+  "notes": "Bridges over water have their shadow on the water again.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
