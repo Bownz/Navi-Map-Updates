@@ -1,7 +1,7 @@
 {
-  "versionCode": 250,
-  "versionName": "2.50",
-  "size": 28569711,
-  "notes": "The car gets smaller in the distance when you move the map away, and grows with the road when you zoom in close. Water moves, and keeps moving when the map is still.",
+  "versionCode": 251,
+  "versionName": "2.51",
+  "size": 28576391,
+  "notes": "Water looks like water: crisp moving waves lit by the sun and sky, at every zoom, and smooth shallows around the shores and islands.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
