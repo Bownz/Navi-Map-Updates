@@ -1,7 +1,7 @@
 {
-  "versionCode": 251,
-  "versionName": "2.51",
-  "size": 28576391,
-  "notes": "Water looks like water: crisp moving waves lit by the sun and sky, at every zoom, and smooth shallows around the shores and islands.",
+  "versionCode": 252,
+  "versionName": "2.52",
+  "size": 28576635,
+  "notes": "Roads no longer change color a few seconds after the map opens when it is raining. Wet roads stay easy to see on the Coast theme.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
