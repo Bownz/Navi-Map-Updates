@@ -1,7 +1,7 @@
 {
-  "versionCode": 241,
-  "versionName": "2.41",
-  "size": 24990553,
-  "notes": "Bridges over water have their shadow on the water again.",
+  "versionCode": 242,
+  "versionName": "2.42",
+  "size": 25866963,
+  "notes": "Bridges over roads and railroads now stand up in 3D, with real measured heights and grass ramps. A bridge turns see-through around your car as you drive under it. To turn it off: Settings, Look, 3D bridges.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
