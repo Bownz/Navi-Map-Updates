@@ -1,7 +1,7 @@
 {
-  "versionCode": 242,
-  "versionName": "2.42",
-  "size": 25866963,
-  "notes": "Bridges over roads and railroads now stand up in 3D, with real measured heights and grass ramps. A bridge turns see-through around your car as you drive under it. To turn it off: Settings, Look, 3D bridges.",
+  "versionCode": 243,
+  "versionName": "2.43",
+  "size": 25860679,
+  "notes": "Zoomed out, buildings keep their roofs and one-way main roads no longer disappear. Roads keep the same color as you zoom.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
