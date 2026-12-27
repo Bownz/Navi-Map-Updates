@@ -1,7 +1,7 @@
 {
-  "versionCode": 245,
-  "versionName": "2.45",
-  "size": 26122183,
-  "notes": "The Massena-Cornwall bridge now stands in 3D, with its towers and cables.",
+  "versionCode": 246,
+  "versionName": "2.46",
+  "size": 28550475,
+  "notes": "On wide roads your car and the route now keep to the right side. Hills in northern New York now use the state laser measurements, so false hills like the one in Ogdensburg are gone.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
