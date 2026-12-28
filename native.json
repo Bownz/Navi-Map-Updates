@@ -1,7 +1,7 @@
 {
-  "versionCode": 261,
-  "versionName": "2.61",
-  "size": 30834987,
-  "notes": "HD: River Road's houses now have their real siding colors, windows, doors, shutters and porches, from open street photos. Country roads have gravel edges; curbs stay in town.",
+  "versionCode": 262,
+  "versionName": "2.62",
+  "size": 30835815,
+  "notes": "HD: 573 River Road rebuilt from open street photos, and extra windows that didn't belong are gone from the block.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
