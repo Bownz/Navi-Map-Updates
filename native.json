@@ -1,7 +1,7 @@
 {
-  "versionCode": 264,
-  "versionName": "2.64",
-  "size": 30850223,
-  "notes": "HD: Main Street in downtown Potsdam now has its real buildings, from the corner by the museum to the river.",
+  "versionCode": 265,
+  "versionName": "2.65",
+  "size": 30850831,
+  "notes": "Our own land map, Norwood to Potsdam: real driveways, yards, fields, woods and ponds, drawn from the state's aerial photos and laser scan.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
