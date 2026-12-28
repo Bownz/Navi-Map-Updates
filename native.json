@@ -1,7 +1,7 @@
 {
-  "versionCode": 260,
-  "versionName": "2.60",
-  "size": 30825975,
-  "notes": "HD: the houses, garages, sheds and porches along River Road in Norwood now have their real shapes, heights and roof colors.",
+  "versionCode": 261,
+  "versionName": "2.61",
+  "size": 30834987,
+  "notes": "HD: River Road's houses now have their real siding colors, windows, doors, shutters and porches, from open street photos. Country roads have gravel edges; curbs stay in town.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
