@@ -1,7 +1,7 @@
 {
-  "versionCode": 257,
-  "versionName": "2.57",
-  "size": 30740555,
-  "notes": "HD view: every tree, including woods and yards, plus the area's real street lights and utility poles; street lights light the road at night. Updates no longer wait until you're parked.",
+  "versionCode": 258,
+  "versionName": "2.58",
+  "size": 30741095,
+  "notes": "HD: brighter nights. The view button now goes from 2D (from above) to 3D to Drive (behind your car). Playing or pausing opens the album cover with the song and artist, like a new song does.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
