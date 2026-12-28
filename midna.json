@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.7",
+  "versionName": "1.8.8",
   "size": 5658031,
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/Midna.apk",
-  "versionCode": 37,
-  "notes": "Heavy bass: a list on Home while your Crushers (or other bass headphones) are connected."
+  "versionCode": 38,
+  "notes": "Fixes the Heavy bass list staying empty. Songs now appear as it finds them."
 }
