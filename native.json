@@ -1,7 +1,7 @@
 {
-  "versionCode": 256,
-  "versionName": "2.56",
-  "size": 30677563,
-  "notes": "HD view: the camera now follows your car in its lane, so it stays centered instead of drifting to the side. Headlights are more even.",
+  "versionCode": 257,
+  "versionName": "2.57",
+  "size": 30740555,
+  "notes": "HD view: every tree, including woods and yards, plus the area's real street lights and utility poles; street lights light the road at night. Updates no longer wait until you're parked.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
