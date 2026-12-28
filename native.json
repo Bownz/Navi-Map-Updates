@@ -1,7 +1,7 @@
 {
-  "versionCode": 265,
-  "versionName": "2.65",
-  "size": 30850831,
-  "notes": "Our own land map, Norwood to Potsdam: real driveways, yards, fields, woods and ponds, drawn from the state's aerial photos and laser scan.",
+  "versionCode": 266,
+  "versionName": "2.66",
+  "size": 30918519,
+  "notes": "Edit the map yourself: in survey mode, the pencil opens an aerial photo where you can add, fix or remove driveways, lots, ponds, woods, fields and yards. Driveways are now even lines, and many more are drawn from Norwood to Potsdam.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
