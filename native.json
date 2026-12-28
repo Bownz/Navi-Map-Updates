@@ -1,7 +1,7 @@
 {
-  "versionCode": 258,
-  "versionName": "2.58",
-  "size": 30741095,
-  "notes": "HD: brighter nights. The view button now goes from 2D (from above) to 3D to Drive (behind your car). Playing or pausing opens the album cover with the song and artist, like a new song does.",
+  "versionCode": 259,
+  "versionName": "2.59",
+  "size": 30766955,
+  "notes": "HD: trees take far less work to draw, so driving should be smoother. Same trees; the far ones are simpler and hidden ones are skipped.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
