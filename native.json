@@ -1,7 +1,7 @@
 {
-  "versionCode": 259,
-  "versionName": "2.59",
-  "size": 30766955,
-  "notes": "HD: trees take far less work to draw, so driving should be smoother. Same trees; the far ones are simpler and hidden ones are skipped.",
+  "versionCode": 260,
+  "versionName": "2.60",
+  "size": 30825975,
+  "notes": "HD: the houses, garages, sheds and porches along River Road in Norwood now have their real shapes, heights and roof colors.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
