@@ -1,7 +1,7 @@
 {
-  "versionCode": 255,
-  "versionName": "2.55",
-  "size": 30677371,
-  "notes": "HD view: windows stay put on their buildings, the camera stays behind you in lots and drive-thrus, headlights no longer glare on snow, flat roofs on restaurants and shops, truer roof colors, and no more flickering buildings.",
+  "versionCode": 256,
+  "versionName": "2.56",
+  "size": 30677563,
+  "notes": "HD view: the camera now follows your car in its lane, so it stays centered instead of drifting to the side. Headlights are more even.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
