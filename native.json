@@ -1,7 +1,7 @@
 {
-  "versionCode": 266,
-  "versionName": "2.66",
-  "size": 30918519,
-  "notes": "Edit the map yourself: in survey mode, the pencil opens an aerial photo where you can add, fix or remove driveways, lots, ponds, woods, fields and yards. Driveways are now even lines, and many more are drawn from Norwood to Potsdam.",
+  "versionCode": 267,
+  "versionName": "2.67",
+  "size": 30906303,
+  "notes": "Houses have sloped roofs on the regular map. Our own land map, the driveways and the map editor are gone.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
