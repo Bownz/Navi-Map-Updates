@@ -1,7 +1,7 @@
 {
-  "versionCode": 267,
-  "versionName": "2.67",
-  "size": 30906303,
-  "notes": "Houses have sloped roofs on the regular map. Our own land map, the driveways and the map editor are gone.",
+  "versionCode": 268,
+  "versionName": "2.68",
+  "size": 30933727,
+  "notes": "A real sky: bands of cloud that follow the weather, rosy at sunrise and sunset, deep blue at night. Buildings have rounded corners and soft roof edges. The map can tilt back further to show more sky.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
