@@ -1,7 +1,7 @@
 {
-  "versionCode": 268,
-  "versionName": "2.68",
-  "size": 30933727,
-  "notes": "A real sky: bands of cloud that follow the weather, rosy at sunrise and sunset, deep blue at night. Buildings have rounded corners and soft roof edges. The map can tilt back further to show more sky.",
+  "versionCode": 269,
+  "versionName": "2.69",
+  "size": 30933903,
+  "notes": "Lighter building walls, and fainter shadows that fade away from the building. With 2.68: a real sky with clouds, and rounded buildings.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
