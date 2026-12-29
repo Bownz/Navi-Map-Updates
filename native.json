@@ -1,7 +1,7 @@
 {
-  "versionCode": 271,
-  "versionName": "2.71",
-  "size": 31026463,
-  "notes": "New trees: a variety of simple trees that match the map, with a soft glow at night, softer fall colors, and snow on top in winter. Lighter to draw than before.",
+  "versionCode": 272,
+  "versionName": "2.72",
+  "size": 31026307,
+  "notes": "Trees are now a mix of three plain kinds: smooth, with branches showing, and a little lumpy. The evergreens are out.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
