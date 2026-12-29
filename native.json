@@ -1,7 +1,7 @@
 {
-  "versionCode": 270,
-  "versionName": "2.70",
-  "size": 30934591,
-  "notes": "Softer trees that match the buildings. Houses have real walls under their roofs, and the night sky blends into the haze.",
+  "versionCode": 271,
+  "versionName": "2.71",
+  "size": 31026463,
+  "notes": "New trees: a variety of simple trees that match the map, with a soft glow at night, softer fall colors, and snow on top in winter. Lighter to draw than before.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
