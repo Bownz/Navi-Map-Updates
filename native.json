@@ -1,7 +1,7 @@
 {
-  "versionCode": 269,
-  "versionName": "2.69",
-  "size": 30933903,
-  "notes": "Lighter building walls, and fainter shadows that fade away from the building. With 2.68: a real sky with clouds, and rounded buildings.",
+  "versionCode": 270,
+  "versionName": "2.70",
+  "size": 30934591,
+  "notes": "Softer trees that match the buildings. Houses have real walls under their roofs, and the night sky blends into the haze.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
