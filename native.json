@@ -1,7 +1,7 @@
 {
-  "versionCode": 287,
-  "versionName": "2.87",
+  "versionCode": 288,
+  "versionName": "2.88",
   "size": 31152375,
-  "notes": "Much more accurate position: the car's speed, steering wheel, gyroscope, reverse, GPS, the road and stop lines now work together, 10 times a second. Car readings come in 5 times faster. No more stuck 72 degrees or yellow dashes on the dashboard.",
+  "notes": "The car dashboard shows engine temperature, heading and elevation. The fan shows on its own now, without the set temperature.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
