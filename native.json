@@ -1,7 +1,7 @@
 {
-  "versionCode": 276,
-  "versionName": "2.76",
-  "size": 31046495,
-  "notes": "Building shadows are one soft fade now, with no steps or hard edges.",
+  "versionCode": 277,
+  "versionName": "2.77",
+  "size": 31046963,
+  "notes": "Once Navi has learned your steering wheel: the car turns with you right away, its front wheels turn with yours, and a missed or early turn is noticed much sooner, no blinker needed.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
