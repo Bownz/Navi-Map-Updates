@@ -1,7 +1,7 @@
 {
-  "versionCode": 277,
-  "versionName": "2.77",
-  "size": 31046963,
-  "notes": "Once Navi has learned your steering wheel: the car turns with you right away, its front wheels turn with yours, and a missed or early turn is noticed much sooner, no blinker needed.",
+  "versionCode": 278,
+  "versionName": "2.78",
+  "size": 31076547,
+  "notes": "The car on the map looks much more like yours: ten-spoke silver wheels, window visors, mud flaps, slim headlights with amber tips, a wide dark lower front, a longer sloping roof.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
