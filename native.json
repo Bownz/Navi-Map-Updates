@@ -1,7 +1,7 @@
 {
-  "versionCode": 286,
-  "versionName": "2.86",
-  "size": 31134631,
-  "notes": "Only the stop signs, yield signs and traffic lights that are yours show on the map, not the ones for side streets.",
+  "versionCode": 287,
+  "versionName": "2.87",
+  "size": 31152375,
+  "notes": "Much more accurate position: the car's speed, steering wheel, gyroscope, reverse, GPS, the road and stop lines now work together, 10 times a second. Car readings come in 5 times faster. No more stuck 72 degrees or yellow dashes on the dashboard.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
