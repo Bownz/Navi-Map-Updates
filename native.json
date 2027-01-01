@@ -1,7 +1,7 @@
 {
-  "versionCode": 283,
-  "versionName": "2.83",
+  "versionCode": 284,
+  "versionName": "2.84",
   "size": 31116291,
-  "notes": "Your car is smoother: true curves all over, no hard edges at the bumper corners, rounded mirrors and rounder tires.",
+  "notes": "Your steering wheel angle is built in now: nothing to learn. It works from the first touch of the wheel. Settings, Car data shows the angle.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
