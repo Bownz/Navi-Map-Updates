@@ -1,7 +1,7 @@
 {
-  "versionCode": 273,
-  "versionName": "2.73",
+  "versionCode": 274,
+  "versionName": "2.74",
   "size": 31026311,
-  "notes": "Headlights on the dashboard and the map stay steady when the car's signal keeps dropping out. The same for high beams and parking lights.",
+  "notes": "The dashboard's lights now copy the car on the map exactly: headlights, high beams, blinkers and brake lights.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
