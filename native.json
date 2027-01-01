@@ -1,7 +1,7 @@
 {
-  "versionCode": 274,
-  "versionName": "2.74",
-  "size": 31026311,
-  "notes": "The dashboard's lights now copy the car on the map exactly: headlights, high beams, blinkers and brake lights.",
+  "versionCode": 275,
+  "versionName": "2.75",
+  "size": 31026403,
+  "notes": "Open apps in phone-width windows beside the map, more than one at a time (turn it on once in Android: hold an app and pick Open in a window). Speed: 5 over stays calm, 5 to 10 over goes from amber to red, and it chirps past 10. Navi also listens for the steering wheel.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
