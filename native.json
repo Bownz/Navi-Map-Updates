@@ -1,7 +1,7 @@
 {
-  "versionCode": 285,
-  "versionName": "2.85",
-  "size": 31116291,
-  "notes": "Driving past a road with your blinker on no longer turns the car: it goes into the side street when you steer, not when you signal.",
+  "versionCode": 286,
+  "versionName": "2.86",
+  "size": 31134631,
+  "notes": "Only the stop signs, yield signs and traffic lights that are yours show on the map, not the ones for side streets.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
