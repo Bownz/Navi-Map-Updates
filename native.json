@@ -1,7 +1,7 @@
 {
-  "versionCode": 292,
-  "versionName": "2.92",
-  "size": 31269343,
-  "notes": "App windows: a dragged app goes where you drop it instead of to the spot before. Chrome, Play Store and apps like them can be dragged too, and remember their place",
+  "versionCode": 293,
+  "versionName": "2.93",
+  "size": 31296087,
+  "notes": "Your car's back is redrawn from a photo: taller tail lights with a clear part, curved trunk lid, plate in its recess, dark lower bumper with reflectors, one exhaust pipe on the right",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
