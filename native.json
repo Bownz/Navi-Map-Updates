@@ -1,7 +1,7 @@
 {
-  "versionCode": 288,
-  "versionName": "2.88",
-  "size": 31152375,
-  "notes": "The car dashboard shows engine temperature, heading and elevation. The fan shows on its own now, without the set temperature.",
+  "versionCode": 289,
+  "versionName": "2.89",
+  "size": 31152471,
+  "notes": "Turns look right: the car lets go of the old road the moment you turn and joins the new street smoothly, without sticking or jumping. The view follows the turn without swinging past it.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
