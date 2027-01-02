@@ -1,7 +1,7 @@
 {
-  "versionCode": 289,
-  "versionName": "2.89",
+  "versionCode": 290,
+  "versionName": "2.90",
   "size": 31152471,
-  "notes": "Turns look right: the car lets go of the old road the moment you turn and joins the new street smoothly, without sticking or jumping. The view follows the turn without swinging past it.",
+  "notes": "Apps open on glass cards, without Android's gray strip. Drag a card by its top to move it; let go at the right edge to dock it. Navi closes its app windows before an update.",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
