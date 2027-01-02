@@ -1,7 +1,7 @@
 {
-  "versionCode": 294,
-  "versionName": "2.94",
-  "size": 31301567,
-  "notes": "Your car is rebuilt from your photos: nose and wide grille, slanted headlights, mirrors and handles, trunk and bumper, dark tail lights with one thin line, shinier silver",
+  "versionCode": 295,
+  "versionName": "2.95",
+  "size": 31406071,
+  "notes": "L-shaped houses and garages get a roof for each wing, measured where the laser scan reached. The dashboard's car matches the one on the map. The health report says where app windows were put",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
