@@ -1,7 +1,7 @@
 {
-  "versionCode": 291,
-  "versionName": "2.91",
+  "versionCode": 292,
+  "versionName": "2.92",
   "size": 31269343,
-  "notes": "Houses stand at their real measured height, with their real roof shape (peaked, hipped, one slope or flat) around the towns. App windows: Chrome and Play Store stay in their window, a dragged app should move with its card, closing should be quicker",
+  "notes": "App windows: a dragged app goes where you drop it instead of to the spot before. Chrome, Play Store and apps like them can be dragged too, and remember their place",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
