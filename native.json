@@ -1,7 +1,7 @@
 {
-  "versionCode": 290,
-  "versionName": "2.90",
-  "size": 31152471,
-  "notes": "Apps open on glass cards, without Android's gray strip. Drag a card by its top to move it; let go at the right edge to dock it. Navi closes its app windows before an update.",
+  "versionCode": 291,
+  "versionName": "2.91",
+  "size": 31269343,
+  "notes": "Houses stand at their real measured height, with their real roof shape (peaked, hipped, one slope or flat) around the towns. App windows: Chrome and Play Store stay in their window, a dragged app should move with its card, closing should be quicker",
   "apk": "https://raw.githubusercontent.com/Bownz/Navi-Map-Updates/main/NaviNative.apk"
 }
